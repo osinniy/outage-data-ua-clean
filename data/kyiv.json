@@ -13993,12 +13993,12 @@
     "text": "За наказом НЕК Укренерго введені екстрені відключення електроенергії.\nГрафіки відключень при цьому не діють. Будь ласка, розумно споживайте електроенергію, якщо вона у вас наразі є, щоб допомогти стабілізувати систему."
   },
   "lastUpdateStatus": {
-    "status": "parsed",
-    "ok": true,
-    "code": 200,
-    "message": null,
-    "at": "2026-12-02T09:36:05.713Z",
-    "attempt": 59085
+    "status": "error",
+    "ok": false,
+    "code": 422,
+    "message": "Marker `DisconSchedule.fact =` not found in /home/runner/work/outage-data-ua/outage-data-ua/outputs/kyiv.html",
+    "at": "2026-12-02T09:42:01.328Z",
+    "attempt": 59086
   },
   "meta": {
     "schemaVersion": "1.0.0",
