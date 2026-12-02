@@ -13997,8 +13997,8 @@
     "ok": false,
     "code": 422,
     "message": "Marker `DisconSchedule.fact =` not found in /home/runner/work/outage-data-ua/outage-data-ua/outputs/kyiv.html",
-    "at": "2026-12-02T10:46:59.358Z",
-    "attempt": 59099
+    "at": "2026-12-02T10:52:04.539Z",
+    "attempt": 59100
   },
   "meta": {
     "schemaVersion": "1.0.0",
