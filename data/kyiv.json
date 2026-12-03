@@ -1,6 +1,6 @@
 {
   "regionId": "kyiv",
-  "lastUpdated": "2026-12-03T14:16:26.728Z",
+  "lastUpdated": "2026-12-03T14:21:18.112Z",
   "fact": {
     "data": {
       "1796248800": {
@@ -13989,19 +13989,21 @@
     },
     "updateFact": "02.12.2026 21:46"
   },
-  "attention": null,
+  "attention": {
+    "text": "За наказом НЕК Укренерго сьогодні діють стабілізаційні відключення електроенергії.\nІндивідуальні графіки за адресою доступні на сайті."
+  },
   "lastUpdateStatus": {
     "status": "parsed",
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2026-12-03T14:16:26.728Z",
-    "attempt": 59425
+    "at": "2026-12-03T14:21:18.112Z",
+    "attempt": 59426
   },
   "meta": {
     "schemaVersion": "1.0.0",
     "contentHash": "edc001f67d0e18e304793c5e40782023915ea74f43b65b7226c4cbacc483832c",
-    "attentionHash": null
+    "attentionHash": "4af3eb0e4712b3fdfd130b7811be6441ac973aa9471aab2cb10eaf8a3fd58fd1"
   },
   "regionAffiliation": "м. Київ"
 }
