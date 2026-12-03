@@ -1,6 +1,6 @@
 {
   "regionId": "dnipro",
-  "lastUpdated": "2026-12-03T08:56:00.713Z",
+  "lastUpdated": "2026-12-03T09:01:27.015Z",
   "fact": {
     "data": {
       "1796248800": {
@@ -7305,21 +7305,19 @@
     },
     "updateFact": "03.12.2026 01:45"
   },
-  "attention": {
-    "text": "За наказом НЕК Укренерго сьогодні діють стабілізаційні відключення електроенергії.\nІндивідуальні графіки за адресою доступні на сайті."
-  },
+  "attention": null,
   "lastUpdateStatus": {
     "status": "parsed",
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2026-12-03T08:56:00.712Z",
-    "attempt": 59362
+    "at": "2026-12-03T09:01:27.014Z",
+    "attempt": 59363
   },
   "meta": {
     "schemaVersion": "1.0.0",
     "contentHash": "14b1f731bd293c1e22525bc433463c9b882646d761e0ffbd516dfdf68c19f098",
-    "attentionHash": "4af3eb0e4712b3fdfd130b7811be6441ac973aa9471aab2cb10eaf8a3fd58fd1"
+    "attentionHash": null
   },
   "regionAffiliation": "Дніпро та обл."
 }
