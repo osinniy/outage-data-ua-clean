@@ -1,6 +1,6 @@
 {
   "regionId": "odesa",
-  "lastUpdated": "2026-12-03T09:21:03.512Z",
+  "lastUpdated": "2026-12-03T09:26:03.820Z",
   "fact": {
     "data": {
       "1796248800": {
@@ -226,8 +226,8 @@
           "11": "no",
           "12": "first",
           "13": "yes",
-          "14": "yes",
-          "15": "yes",
+          "14": "no",
+          "15": "no",
           "16": "yes",
           "17": "yes",
           "18": "yes",
@@ -251,9 +251,9 @@
           "10": "no",
           "11": "no",
           "12": "first",
-          "13": "yes",
-          "14": "yes",
-          "15": "yes",
+          "13": "no",
+          "14": "no",
+          "15": "no",
           "16": "yes",
           "17": "yes",
           "18": "yes",
@@ -318,7 +318,7 @@
         }
       }
     },
-    "update": "03.12.2026 09:58",
+    "update": "03.12.2026 11:18",
     "today": 1796248800
   },
   "preset": {
@@ -2695,7 +2695,7 @@
         }
       }
     },
-    "updateFact": "03.12.2026 09:58"
+    "updateFact": "03.12.2026 11:18"
   },
   "attention": null,
   "lastUpdateStatus": {
@@ -2703,12 +2703,12 @@
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2026-12-03T09:21:03.512Z",
-    "attempt": 59367
+    "at": "2026-12-03T09:26:03.819Z",
+    "attempt": 59368
   },
   "meta": {
     "schemaVersion": "1.0.0",
-    "contentHash": "1080dbddddb68bdcc949ce94fa0b7f05cd0337468e2f4ac07c787cb3bfae91e6",
+    "contentHash": "01c201a01d929d81386379f5cf7a8abd0ab39e385765f538b865492376136c68",
     "attentionHash": null
   },
   "regionAffiliation": "Одеса та обл."
