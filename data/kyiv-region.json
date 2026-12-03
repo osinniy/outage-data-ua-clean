@@ -1,6 +1,6 @@
 {
   "regionId": "kyiv-region",
-  "lastUpdated": "2026-12-03T09:06:01.069Z",
+  "lastUpdated": "2026-12-03T09:11:12.432Z",
   "fact": {
     "data": {
       "1796248800": {
@@ -72,8 +72,8 @@
           "13": "no",
           "14": "no",
           "15": "no",
-          "16": "yes",
-          "17": "yes",
+          "16": "no",
+          "17": "no",
           "18": "yes",
           "19": "yes",
           "20": "yes",
@@ -200,7 +200,7 @@
           "11": "yes",
           "12": "yes",
           "13": "yes",
-          "14": "second",
+          "14": "no",
           "15": "no",
           "16": "no",
           "17": "no",
@@ -253,7 +253,7 @@
           "12": "no",
           "13": "no",
           "14": "no",
-          "15": "yes",
+          "15": "no",
           "16": "yes",
           "17": "yes",
           "18": "yes",
@@ -277,8 +277,8 @@
           "10": "no",
           "11": "no",
           "12": "no",
-          "13": "first",
-          "14": "yes",
+          "13": "no",
+          "14": "first",
           "15": "yes",
           "16": "yes",
           "17": "yes",
@@ -307,7 +307,7 @@
           "14": "yes",
           "15": "yes",
           "16": "yes",
-          "17": "yes",
+          "17": "second",
           "18": "no",
           "19": "no",
           "20": "no",
@@ -318,7 +318,7 @@
         }
       }
     },
-    "update": "03.12.2026 10:15",
+    "update": "03.12.2026 11:05",
     "today": 1796248800
   },
   "preset": {
@@ -2695,7 +2695,7 @@
         }
       }
     },
-    "updateFact": "03.12.2026 10:15"
+    "updateFact": "03.12.2026 11:05"
   },
   "attention": null,
   "lastUpdateStatus": {
@@ -2703,12 +2703,12 @@
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2026-12-03T09:06:01.069Z",
-    "attempt": 59364
+    "at": "2026-12-03T09:11:12.431Z",
+    "attempt": 59365
   },
   "meta": {
     "schemaVersion": "1.0.0",
-    "contentHash": "1cddc9c33f4207eddc94a1a739c48a3f05fed67f669685402656195a3d10a465",
+    "contentHash": "74533ae2ec9dd034021d5ae99783ac57f40c7186efa8831b5116ccec6ff3bf5c",
     "attentionHash": null
   },
   "regionAffiliation": "Київська обл."
