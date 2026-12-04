@@ -17,7 +17,7 @@ jobs:
   # Job 1: Fetch and parse HTML for all regions
   fetch-and-parse:
     name: Fetch and parse HTML
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     outputs:
       regions: ${{ steps.set-matrix.outputs.regions }}
       has_changes: ${{ steps.check-changes.outputs.has_changes }}
@@ -147,7 +147,7 @@ jobs:
   # Job 2: Render images for each region in parallel
   render-images:
     name: Render ${{ matrix.region }}
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     needs: fetch-and-parse
     if: needs.fetch-and-parse.outputs.has_changes == 'true'
     strategy:
@@ -219,7 +219,7 @@ jobs:
   # Job 3: Commit all changes (JSON + images) in a single commit
   commit-all:
     name: Commit all changes
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     needs: [fetch-and-parse, render-images]
     if: needs.fetch-and-parse.outputs.has_changes == 'true' && github.ref_name == 'main'
     env:
