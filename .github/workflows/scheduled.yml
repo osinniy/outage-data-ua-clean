@@ -2,6 +2,10 @@ name: Scheduled Pipeline
 permissions:
   contents: write
 
+concurrency:
+  group: outage-data-pipeline
+  cancel-in-progress: false
+
 on:
   # Allows manual trigger from the Actions tab and GitHub API
   workflow_dispatch:
@@ -16,6 +20,7 @@ jobs:
   fetch-and-parse:
     name: Fetch and parse HTML
     runs-on: ubuntu-24.04
+    timeout-minutes: 15
     outputs:
       regions: ${{ steps.set-matrix.outputs.regions }}
       has_changes: ${{ steps.check-changes.outputs.has_changes }}
@@ -146,6 +151,7 @@ jobs:
   render-images:
     name: Render ${{ matrix.region }}
     runs-on: ubuntu-24.04
+    timeout-minutes: 15
     needs: fetch-and-parse
     if: needs.fetch-and-parse.outputs.has_changes == 'true'
     strategy:
@@ -218,6 +224,7 @@ jobs:
   commit-all:
     name: Commit all changes
     runs-on: ubuntu-24.04
+    timeout-minutes: 10
     needs: [fetch-and-parse, render-images]
     if: needs.fetch-and-parse.outputs.has_changes == 'true' && github.ref_name == 'main'
     env:
