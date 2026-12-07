@@ -2701,12 +2701,12 @@
     "text": "За наказом НЕК Укренерго 07.12 діють стабілізаційні відключення електроенергії.\nЧерез аварію в мережі знеструмлені частково Броварський та Бучанський райони. Тут графіки не діють."
   },
   "lastUpdateStatus": {
-    "status": "parsed",
-    "ok": true,
-    "code": 200,
-    "message": null,
-    "at": "2026-12-07T08:10:55.736Z",
-    "attempt": 60409
+    "status": "error",
+    "ok": false,
+    "code": 422,
+    "message": "Marker `DisconSchedule.fact =` not found in /home/runner/work/outage-data-ua-clean/outage-data-ua-clean/outputs/kyiv-region.html",
+    "at": "2026-12-07T08:16:59.342Z",
+    "attempt": 60410
   },
   "meta": {
     "schemaVersion": "1.0.0",

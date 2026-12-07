@@ -2701,12 +2701,12 @@
     "text": "За наказом НЕК Укренерго сьогодні діють стабілізаційні відключення електроенергії.\nБудь ласка, розумно споживайте електроенергію — це допоможе зменшити навантаження на мережу та уникнути екстрених відключень.\n7 грудня з 10:00 до 15:00 для проведення планових ремонтів у частині Болградського району буде відсутнє світло. Терміни можуть бути подовжені через тривогу."
   },
   "lastUpdateStatus": {
-    "status": "parsed",
-    "ok": true,
-    "code": 200,
-    "message": null,
-    "at": "2026-12-07T08:10:55.825Z",
-    "attempt": 60409
+    "status": "error",
+    "ok": false,
+    "code": 422,
+    "message": "Marker `DisconSchedule.fact =` not found in /home/runner/work/outage-data-ua-clean/outage-data-ua-clean/outputs/odesa.html",
+    "at": "2026-12-07T08:16:59.412Z",
+    "attempt": 60410
   },
   "meta": {
     "schemaVersion": "1.0.0",
