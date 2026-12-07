@@ -1,6 +1,6 @@
 {
   "regionId": "dnipro",
-  "lastUpdated": "2026-12-07T15:05:56.716Z",
+  "lastUpdated": "2026-12-07T15:16:05.514Z",
   "fact": {
     "data": {
       "1796594400": {
@@ -7309,12 +7309,12 @@
     "text": "За наказом НЕК Укренерго сьогодні діють стабілізаційні відключення електроенергії.\nІндивідуальні графіки за адресою доступні на сайті."
   },
   "lastUpdateStatus": {
-    "status": "error",
-    "ok": false,
-    "code": 422,
-    "message": "Marker `DisconSchedule.fact =` not found in /home/runner/work/outage-data-ua-clean/outage-data-ua-clean/outputs/dnipro.html",
-    "at": "2026-12-07T15:11:15.663Z",
-    "attempt": 60494
+    "status": "parsed",
+    "ok": true,
+    "code": 200,
+    "message": null,
+    "at": "2026-12-07T15:16:05.513Z",
+    "attempt": 60495
   },
   "meta": {
     "schemaVersion": "1.0.0",
