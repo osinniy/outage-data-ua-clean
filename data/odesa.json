@@ -1,6 +1,6 @@
 {
   "regionId": "odesa",
-  "lastUpdated": "2026-12-09T04:15:57.713Z",
+  "lastUpdated": "2026-12-09T04:25:48.425Z",
   "fact": {
     "data": {
       "1796767200": {
@@ -2701,12 +2701,12 @@
     "text": "За наказом НЕК Укренерго сьогодні діють стабілізаційні відключення електроенергії.\n9 та 10 грудня з 08:00 до 17:00 для проведення планових ремонтів у частині Приморського району Одеси буде відсутнє світло. В цей час у частині Одеського району області можливі короткочасні відключення - до 1 години. Терміни можуть бути подовжені через тривогу."
   },
   "lastUpdateStatus": {
-    "status": "error",
-    "ok": false,
-    "code": 422,
-    "message": "Marker `DisconSchedule.fact =` not found in /home/runner/work/outage-data-ua-clean/outage-data-ua-clean/outputs/odesa.html",
-    "at": "2026-12-09T04:21:31.268Z",
-    "attempt": 60927
+    "status": "parsed",
+    "ok": true,
+    "code": 200,
+    "message": null,
+    "at": "2026-12-09T04:25:48.425Z",
+    "attempt": 60928
   },
   "meta": {
     "schemaVersion": "1.0.0",

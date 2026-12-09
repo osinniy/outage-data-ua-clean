@@ -1,6 +1,6 @@
 {
   "regionId": "kyiv-region",
-  "lastUpdated": "2026-12-09T04:15:57.637Z",
+  "lastUpdated": "2026-12-09T04:25:48.358Z",
   "fact": {
     "data": {
       "1796767200": {
@@ -11,8 +11,8 @@
           "4": "no",
           "5": "no",
           "6": "no",
-          "7": "no",
-          "8": "first",
+          "7": "first",
+          "8": "yes",
           "9": "yes",
           "10": "yes",
           "11": "yes",
@@ -318,7 +318,7 @@
         }
       }
     },
-    "update": "09.12.2026 04:04",
+    "update": "09.12.2026 06:16",
     "today": 1796767200
   },
   "preset": {
@@ -2695,22 +2695,22 @@
         }
       }
     },
-    "updateFact": "09.12.2026 04:04"
+    "updateFact": "09.12.2026 06:16"
   },
   "attention": {
     "text": "За наказом НЕК Укренерго 09.12 діють стабілізаційні відключення електроенергії.\nБудь ласка, розумно споживайте електроенергію — це допоможе зменшити навантаження на мережу та уникнути екстрених відключень."
   },
   "lastUpdateStatus": {
-    "status": "error",
-    "ok": false,
-    "code": 422,
-    "message": "Marker `DisconSchedule.fact =` not found in /home/runner/work/outage-data-ua-clean/outage-data-ua-clean/outputs/kyiv-region.html",
-    "at": "2026-12-09T04:21:31.204Z",
-    "attempt": 60927
+    "status": "parsed",
+    "ok": true,
+    "code": 200,
+    "message": null,
+    "at": "2026-12-09T04:25:48.358Z",
+    "attempt": 60928
   },
   "meta": {
     "schemaVersion": "1.0.0",
-    "contentHash": "42e8c80239f7388344312aea672cc0ecc0c2ddb1bbf2035e88ec4407939e2347",
+    "contentHash": "4590324a34782836b9c9807e14c751416c5656a7b6185e40ca869f1f2b759f7a",
     "attentionHash": "55a388f134fab41cdbbb83b03d2ddc65af9a38379034d9eee2eb84c269e30c13"
   },
   "regionAffiliation": "Київська обл."

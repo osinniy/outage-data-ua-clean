@@ -1,6 +1,6 @@
 {
   "regionId": "dnipro",
-  "lastUpdated": "2026-12-09T04:15:57.597Z",
+  "lastUpdated": "2026-12-09T04:25:48.322Z",
   "fact": {
     "data": {
       "1796767200": {
@@ -7309,12 +7309,12 @@
     "text": "У м. Дніпро, м. Нікополь, м. Марганець та у частині Дніпровського та Самарівського району запроваджено екстрені відключення.\nДля решти області стабілізаційні відключення.\nДякуємо за ваше розуміння."
   },
   "lastUpdateStatus": {
-    "status": "error",
-    "ok": false,
-    "code": 422,
-    "message": "Marker `DisconSchedule.fact =` not found in /home/runner/work/outage-data-ua-clean/outage-data-ua-clean/outputs/dnipro.html",
-    "at": "2026-12-09T04:21:31.171Z",
-    "attempt": 60928
+    "status": "parsed",
+    "ok": true,
+    "code": 200,
+    "message": null,
+    "at": "2026-12-09T04:25:48.322Z",
+    "attempt": 60929
   },
   "meta": {
     "schemaVersion": "1.0.0",
