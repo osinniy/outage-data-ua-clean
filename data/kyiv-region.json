@@ -2701,12 +2701,12 @@
     "text": "За наказом НЕК Укренерго 10.12 діють стабілізаційні відключення електроенергії.\nБудь ласка, розумно споживайте електроенергію — це допоможе зменшити навантаження на мережу та уникнути екстрених відключень."
   },
   "lastUpdateStatus": {
-    "status": "parsed",
-    "ok": true,
-    "code": 200,
-    "message": null,
-    "at": "2026-12-10T19:01:03.084Z",
-    "attempt": 61384
+    "status": "error",
+    "ok": false,
+    "code": 422,
+    "message": "Marker `DisconSchedule.fact =` not found in /home/runner/work/outage-data-ua-clean/outage-data-ua-clean/outputs/kyiv-region.html",
+    "at": "2026-12-10T19:12:12.555Z",
+    "attempt": 61385
   },
   "meta": {
     "schemaVersion": "1.0.0",
