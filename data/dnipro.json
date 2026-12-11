@@ -1,6 +1,6 @@
 {
   "regionId": "dnipro",
-  "lastUpdated": "2026-12-11T04:26:02.814Z",
+  "lastUpdated": "2026-12-11T04:31:11.181Z",
   "fact": {
     "data": {
       "1796940000": {
@@ -7306,20 +7306,20 @@
     "updateFact": "10.12.2026 22:45"
   },
   "attention": {
-    "text": "У м. Нікополь та м. Марганець запроваджено екстрені відключення.\nДля решти області стабілізаційні відключення."
+    "text": "У м. Павлоград, Павлоградський район, м. Нікополь та м. Марганець запроваджено екстрені відключення.\nДля решти області стабілізаційні відключення."
   },
   "lastUpdateStatus": {
     "status": "parsed",
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2026-12-11T04:26:02.813Z",
-    "attempt": 61495
+    "at": "2026-12-11T04:31:11.181Z",
+    "attempt": 61496
   },
   "meta": {
     "schemaVersion": "1.0.0",
     "contentHash": "aee13c7edaae844b611ac666d68cb32368ad381c2d62d95b49c25869fe09ffd3",
-    "attentionHash": "ab4c2ea63736cb9a7c3d0ef8d71e141607ef5b47cf528ac7743ede3ee0626142"
+    "attentionHash": "688254fb678425b8c1f18dbbc7bed1ea20082cbfdc1ba0af7580080d6069f877"
   },
   "regionAffiliation": "Дніпро та обл."
 }
