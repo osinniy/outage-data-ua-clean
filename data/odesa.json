@@ -1,6 +1,6 @@
 {
   "regionId": "odesa",
-  "lastUpdated": "2026-12-11T22:26:01.809Z",
+  "lastUpdated": "2026-12-11T22:30:59.746Z",
   "fact": {
     "data": {
       "1797026400": {
@@ -2697,21 +2697,19 @@
     },
     "updateFact": "11.12.2026 23:34"
   },
-  "attention": {
-    "text": "За наказом НЕК Укренерго сьогодні діють стабілізаційні відключення електроенергії.\nБудь ласка, розумно споживайте електроенергію — це допоможе зменшити навантаження на мережу та уникнути екстрених відключень."
-  },
+  "attention": null,
   "lastUpdateStatus": {
     "status": "parsed",
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2026-12-11T22:26:01.808Z",
-    "attempt": 61708
+    "at": "2026-12-11T22:30:59.746Z",
+    "attempt": 61709
   },
   "meta": {
     "schemaVersion": "1.0.0",
     "contentHash": "5905b5965bf868562752ecf64a830888b1b84c9ee80a0db3aaedf21e3dd302a7",
-    "attentionHash": "b074b7fcabaec307d5d648c716e3715c2bfd1a7a4c8354e90f0254a7344ac814"
+    "attentionHash": null
   },
   "regionAffiliation": "Одеса та обл."
 }
