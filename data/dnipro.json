@@ -1,6 +1,6 @@
 {
   "regionId": "dnipro",
-  "lastUpdated": "2026-12-12T05:35:54.100Z",
+  "lastUpdated": "2026-12-12T05:41:08.120Z",
   "fact": {
     "data": {
       "1797026400": {
@@ -7306,20 +7306,20 @@
     "updateFact": "11.12.2026 22:29"
   },
   "attention": {
-    "text": "У м. Дніпро та Дніпровський район запроваджено екстрені відключення.\nДля решти області стабілізаційні відключення."
+    "text": "За наказом НЕК Укренерго сьогодні діють стабілізаційні відключення електроенергії."
   },
   "lastUpdateStatus": {
     "status": "parsed",
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2026-12-12T05:35:54.099Z",
-    "attempt": 61795
+    "at": "2026-12-12T05:41:08.119Z",
+    "attempt": 61796
   },
   "meta": {
     "schemaVersion": "1.0.0",
     "contentHash": "3d20f89dd6088d86e300b1b5da1b1ff5521c10b4ca1e9e37cd66f325cd4715ba",
-    "attentionHash": "13e6026eed646903c6f7df22dd6d7f324a5955e3d128ddd872875c4ca257f24b"
+    "attentionHash": "483d6593baa7ab9794df46c29d338457aed86f326c6e899effcd903f26013317"
   },
   "regionAffiliation": "Дніпро та обл."
 }
