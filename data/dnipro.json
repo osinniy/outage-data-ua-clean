@@ -1,6 +1,6 @@
 {
   "regionId": "dnipro",
-  "lastUpdated": "2026-12-14T11:35:51.505Z",
+  "lastUpdated": "2026-12-14T12:01:00.348Z",
   "fact": {
     "data": {
       "1797199200": {
@@ -7309,12 +7309,12 @@
     "text": "За наказом НЕК Укренерго сьогодні діють стабілізаційні відключення електроенергії.\nЧастина м. Дніпро та Дніпровський район, м. Марганець - аварійні відключення."
   },
   "lastUpdateStatus": {
-    "status": "error",
-    "ok": false,
-    "code": 422,
-    "message": "Marker `DisconSchedule.fact =` not found in /home/runner/work/outage-data-ua-clean/outage-data-ua-clean/outputs/dnipro.html",
-    "at": "2026-12-14T11:53:27.489Z",
-    "attempt": 62437
+    "status": "parsed",
+    "ok": true,
+    "code": 200,
+    "message": null,
+    "at": "2026-12-14T12:01:00.347Z",
+    "attempt": 62438
   },
   "meta": {
     "schemaVersion": "1.0.0",
