@@ -2701,12 +2701,12 @@
     "text": "За наказом НЕК Укренерго сьогодні діють стабілізаційні відключення електроенергії.\n14 грудня з 08:00 до 18:00 для проведення планових ремонтів у частині Пересипського району Одеси та Ізмаїльського району області буде відсутнє світло.\nТерміни можуть бути подовжені через тривогу."
   },
   "lastUpdateStatus": {
-    "status": "parsed",
-    "ok": true,
-    "code": 200,
-    "message": null,
-    "at": "2026-12-14T11:35:51.637Z",
-    "attempt": 62435
+    "status": "error",
+    "ok": false,
+    "code": 422,
+    "message": "Marker `DisconSchedule.fact =` not found in /home/runner/work/outage-data-ua-clean/outage-data-ua-clean/outputs/odesa.html",
+    "at": "2026-12-14T11:53:27.618Z",
+    "attempt": 62436
   },
   "meta": {
     "schemaVersion": "1.0.0",
