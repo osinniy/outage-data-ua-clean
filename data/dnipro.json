@@ -7781,8 +7781,8 @@
     "ok": false,
     "code": 422,
     "message": "Marker `DisconSchedule.fact =` not found in /home/runner/work/outage-data-ua-clean/outage-data-ua-clean/outputs/dnipro.html",
-    "at": "2026-12-16T21:41:01.991Z",
-    "attempt": 63121
+    "at": "2026-12-16T21:46:08.048Z",
+    "attempt": 63122
   },
   "meta": {
     "schemaVersion": "1.0.0",
