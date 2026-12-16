@@ -2701,12 +2701,12 @@
     "text": "За наказом НЕК Укренерго 16.12 діють стабілізаційні відключення електроенергії.\nВ частині Бучанського району застосовуються екстрені відключення."
   },
   "lastUpdateStatus": {
-    "status": "parsed",
-    "ok": true,
-    "code": 200,
-    "message": null,
-    "at": "2026-12-16T11:06:08.620Z",
-    "attempt": 62997
+    "status": "error",
+    "ok": false,
+    "code": 422,
+    "message": "Marker `DisconSchedule.fact =` not found in /home/runner/work/outage-data-ua-clean/outage-data-ua-clean/outputs/kyiv-region.html",
+    "at": "2026-12-16T11:11:08.481Z",
+    "attempt": 62998
   },
   "meta": {
     "schemaVersion": "1.0.0",
