@@ -1,6 +1,6 @@
 {
   "regionId": "odesa",
-  "lastUpdated": "2026-12-16T22:10:59.601Z",
+  "lastUpdated": "2026-12-16T22:40:57.747Z",
   "fact": {
     "data": {
       "1797458400": {
@@ -2699,12 +2699,12 @@
   },
   "attention": null,
   "lastUpdateStatus": {
-    "status": "error",
-    "ok": false,
-    "code": 422,
-    "message": "Marker `DisconSchedule.fact =` not found in /home/runner/work/outage-data-ua-clean/outage-data-ua-clean/outputs/odesa.html",
-    "at": "2026-12-16T22:36:01.986Z",
-    "attempt": 63131
+    "status": "parsed",
+    "ok": true,
+    "code": 200,
+    "message": null,
+    "at": "2026-12-16T22:40:57.746Z",
+    "attempt": 63132
   },
   "meta": {
     "schemaVersion": "1.0.0",
