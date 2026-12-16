@@ -1,6 +1,6 @@
 {
   "regionId": "dnipro",
-  "lastUpdated": "2026-12-16T09:55:51.034Z",
+  "lastUpdated": "2026-12-16T10:01:12.367Z",
   "fact": {
     "data": {
       "1797372000": {
@@ -7306,20 +7306,20 @@
     "updateFact": "15.12.2026 22:19"
   },
   "attention": {
-    "text": "За наказом НЕК Укренерго сьогодні діють стабілізаційні відключення електроенергії.\nЧастина м. Дніпро та Дніпровський район, м. Марганець - аварійні відключення."
+    "text": "За наказом НЕК Укренерго сьогодні діють стабілізаційні відключення електроенергії."
   },
   "lastUpdateStatus": {
     "status": "parsed",
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2026-12-16T09:55:51.033Z",
-    "attempt": 62984
+    "at": "2026-12-16T10:01:12.366Z",
+    "attempt": 62985
   },
   "meta": {
     "schemaVersion": "1.0.0",
     "contentHash": "9c1067632886a188a4fe6ecea5e08deeacfcf03c97bb65b5601c6112e3e0b197",
-    "attentionHash": "de6f8949b461dcdc16dcead21b40b8c6464168adc0950c05c4ad8183bbedb264"
+    "attentionHash": "483d6593baa7ab9794df46c29d338457aed86f326c6e899effcd903f26013317"
   },
   "regionAffiliation": "Дніпро та обл."
 }
