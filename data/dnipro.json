@@ -1,6 +1,6 @@
 {
   "regionId": "dnipro",
-  "lastUpdated": "2026-12-17T05:46:01.256Z",
+  "lastUpdated": "2026-12-17T05:51:00.480Z",
   "fact": {
     "data": {
       "1797458400": {
@@ -7306,20 +7306,20 @@
     "updateFact": "16.12.2026 21:45"
   },
   "attention": {
-    "text": "За наказом НЕК Укренерго сьогодні діють стабілізаційні відключення електроенергії.\nУ частині м. Нікополь зникло світло через локальну аварію в мережі. Фахівці вже працюють над відновленням електропостачання."
+    "text": "За наказом НЕК Укренерго сьогодні діють стабілізаційні відключення електроенергії."
   },
   "lastUpdateStatus": {
     "status": "parsed",
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2026-12-17T05:46:01.256Z",
-    "attempt": 63217
+    "at": "2026-12-17T05:51:00.480Z",
+    "attempt": 63218
   },
   "meta": {
     "schemaVersion": "1.0.0",
     "contentHash": "849157df0feb8aaf89ad0c48a7cc30c62bf5f7aff1d4ac82ddab6b34f16e68d9",
-    "attentionHash": "174ddeeba1f5fc722a54053045e28cbcbc50d5dd8068f86cee80eaa5a6f8d021"
+    "attentionHash": "483d6593baa7ab9794df46c29d338457aed86f326c6e899effcd903f26013317"
   },
   "regionAffiliation": "Дніпро та обл."
 }
