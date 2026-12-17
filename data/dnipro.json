@@ -1,6 +1,6 @@
 {
   "regionId": "dnipro",
-  "lastUpdated": "2026-12-17T17:55:48.284Z",
+  "lastUpdated": "2026-12-17T18:01:15.599Z",
   "fact": {
     "data": {
       "1797458400": {
@@ -7306,20 +7306,20 @@
     "updateFact": "17.12.2026 16:18"
   },
   "attention": {
-    "text": "Нікополі діють екстрені відключення світла. Тут графіки не діють.\nДля решти області продовжуються стабілізаційні відключення.\nІндивідуальні графіки за адресою доступні на сайті."
+    "text": "Ми проводимо технічні роботи, деякі сервіси тимчасово недоступні. Повідомляйте про відсутність світла в чат-боті Viber або Telegram"
   },
   "lastUpdateStatus": {
     "status": "parsed",
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2026-12-17T17:55:48.284Z",
-    "attempt": 63363
+    "at": "2026-12-17T18:01:15.599Z",
+    "attempt": 63364
   },
   "meta": {
     "schemaVersion": "1.0.0",
     "contentHash": "d8d40308a674b4fbdda857a3aa6244d30240eb6bdd8a84a482bde86ac0e81efd",
-    "attentionHash": "ee1bb91735a07bfb02a31303334aa604d6bf27082730b8df38343bd7bde0eb5d"
+    "attentionHash": "28467b66624af88f197c634e6d3e6c43c8438f290e0c5fcba88e5fa8155960d9"
   },
   "regionAffiliation": "Дніпро та обл."
 }
