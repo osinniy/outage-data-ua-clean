@@ -3015,12 +3015,12 @@
     "text": "18 грудня з 09:00 до 17:00 для проведення планових ремонтів у частині Одеського та Білгород-Дністровського районів буде відсутнє світло. Також в Одеському районі можливі короткочасні відключення - до 1 години. У разі оголошення повітряної тривоги терміни можуть бути подовжені.\nМи проводимо технічні роботи, деякі сервіси тимчасово недоступні. Повідомляйте про відсутність світла в чат-боті Viber або Telegram"
   },
   "lastUpdateStatus": {
-    "status": "parsed",
-    "ok": true,
-    "code": 200,
-    "message": null,
-    "at": "2026-12-17T20:51:25.346Z",
-    "attempt": 63397
+    "status": "error",
+    "ok": false,
+    "code": 422,
+    "message": "Marker `DisconSchedule.fact =` not found in /home/runner/work/outage-data-ua-clean/outage-data-ua-clean/outputs/odesa.html",
+    "at": "2026-12-17T20:56:04.024Z",
+    "attempt": 63398
   },
   "meta": {
     "schemaVersion": "1.0.0",
