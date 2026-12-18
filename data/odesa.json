@@ -3019,8 +3019,8 @@
     "ok": false,
     "code": 422,
     "message": "Marker `DisconSchedule.fact =` not found in /home/runner/work/outage-data-ua-clean/outage-data-ua-clean/outputs/odesa.html",
-    "at": "2026-12-18T01:16:11.802Z",
-    "attempt": 63449
+    "at": "2026-12-18T01:21:14.857Z",
+    "attempt": 63450
   },
   "meta": {
     "schemaVersion": "1.0.0",
