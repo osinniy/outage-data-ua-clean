@@ -1,6 +1,6 @@
 {
   "regionId": "kyiv-region",
-  "lastUpdated": "2026-12-18T21:31:07.922Z",
+  "lastUpdated": "2026-12-18T21:40:59.161Z",
   "fact": {
     "data": {
       "1797544800": {
@@ -132,7 +132,7 @@
           "21": "yes",
           "22": "yes",
           "23": "no",
-          "24": "no"
+          "24": "first"
         },
         "GPV3.2": {
           "1": "no",
@@ -423,7 +423,7 @@
           "24": "yes"
         },
         "GPV3.1": {
-          "1": "no",
+          "1": "yes",
           "2": "first",
           "3": "yes",
           "4": "yes",
@@ -498,10 +498,10 @@
           "21": "no",
           "22": "no",
           "23": "no",
-          "24": "yes"
+          "24": "no"
         },
         "GPV4.2": {
-          "1": "yes",
+          "1": "no",
           "2": "yes",
           "3": "yes",
           "4": "yes",
@@ -524,7 +524,7 @@
           "21": "no",
           "22": "no",
           "23": "no",
-          "24": "no"
+          "24": "yes"
         },
         "GPV5.1": {
           "1": "yes",
@@ -632,7 +632,7 @@
         }
       }
     },
-    "update": "18.12.2026 21:40",
+    "update": "18.12.2026 23:37",
     "today": 1797544800
   },
   "preset": {
@@ -3009,22 +3009,22 @@
         }
       }
     },
-    "updateFact": "18.12.2026 21:40"
+    "updateFact": "18.12.2026 23:37"
   },
   "attention": {
     "text": "Ми проводимо технічні роботи, деякі сервіси тимчасово недоступні. Повідомляйте про відсутність світла в чат-боті Viber або Telegram"
   },
   "lastUpdateStatus": {
-    "status": "error",
-    "ok": false,
-    "code": 422,
-    "message": "Marker `DisconSchedule.fact =` not found in /home/runner/work/outage-data-ua-clean/outage-data-ua-clean/outputs/kyiv-region.html",
-    "at": "2026-12-18T21:36:05.812Z",
-    "attempt": 63689
+    "status": "parsed",
+    "ok": true,
+    "code": 200,
+    "message": null,
+    "at": "2026-12-18T21:40:59.161Z",
+    "attempt": 63690
   },
   "meta": {
     "schemaVersion": "1.0.0",
-    "contentHash": "0620022f8cbcb2b3db0af0fca2c3944c368b3a4600edb9118795b215ecda618a",
+    "contentHash": "ac257b823e4bc0ebbb5934f895912e9a3502f1aba5ba1285645ea7d836dab5c1",
     "attentionHash": "28467b66624af88f197c634e6d3e6c43c8438f290e0c5fcba88e5fa8155960d9"
   },
   "regionAffiliation": "Київська обл."
