@@ -1,6 +1,6 @@
 {
   "regionId": "odesa",
-  "lastUpdated": "2026-12-18T19:01:18.942Z",
+  "lastUpdated": "2026-12-18T19:10:56.686Z",
   "fact": {
     "data": {
       "1797544800": {
@@ -550,7 +550,7 @@
           "21": "yes",
           "22": "yes",
           "23": "second",
-          "24": "first"
+          "24": "no"
         },
         "GPV5.2": {
           "1": "yes",
@@ -576,7 +576,7 @@
           "21": "yes",
           "22": "yes",
           "23": "second",
-          "24": "first"
+          "24": "no"
         },
         "GPV6.1": {
           "1": "yes",
@@ -602,7 +602,7 @@
           "21": "yes",
           "22": "yes",
           "23": "second",
-          "24": "first"
+          "24": "no"
         },
         "GPV6.2": {
           "1": "yes",
@@ -628,11 +628,11 @@
           "21": "yes",
           "22": "yes",
           "23": "second",
-          "24": "first"
+          "24": "no"
         }
       }
     },
-    "update": "18.12.2026 20:56",
+    "update": "18.12.2026 21:02",
     "today": 1797544800
   },
   "preset": {
@@ -3009,22 +3009,22 @@
         }
       }
     },
-    "updateFact": "18.12.2026 20:56"
+    "updateFact": "18.12.2026 21:02"
   },
   "attention": {
     "text": "Ми проводимо технічні роботи, деякі сервіси тимчасово недоступні. Повідомляйте про відсутність світла в чат-боті Viber або Telegram"
   },
   "lastUpdateStatus": {
-    "status": "error",
-    "ok": false,
-    "code": 422,
-    "message": "Marker `DisconSchedule.fact =` not found in /home/runner/work/outage-data-ua-clean/outage-data-ua-clean/outputs/odesa.html",
-    "at": "2026-12-18T19:06:02.722Z",
-    "attempt": 63662
+    "status": "parsed",
+    "ok": true,
+    "code": 200,
+    "message": null,
+    "at": "2026-12-18T19:10:56.686Z",
+    "attempt": 63663
   },
   "meta": {
     "schemaVersion": "1.0.0",
-    "contentHash": "12ffd6a44fce7a04c71f3886d1a2c00294e43d76708a0eddf7c85ccb921fc557",
+    "contentHash": "4fbe939984abc7719881388a1423444f1daf034f8268a6e6b2af9dd5edb3e3bc",
     "attentionHash": "28467b66624af88f197c634e6d3e6c43c8438f290e0c5fcba88e5fa8155960d9"
   },
   "regionAffiliation": "Одеса та обл."
