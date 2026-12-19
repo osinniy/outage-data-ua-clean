@@ -1,6 +1,6 @@
 {
   "regionId": "odesa",
-  "lastUpdated": "2026-12-19T03:31:03.700Z",
+  "lastUpdated": "2026-12-19T03:35:43.544Z",
   "fact": {
     "data": {
       "1797631200": {
@@ -63,7 +63,7 @@
           "4": "yes",
           "5": "yes",
           "6": "yes",
-          "7": "no",
+          "7": "yes",
           "8": "no",
           "9": "no",
           "10": "yes",
@@ -89,7 +89,7 @@
           "4": "yes",
           "5": "yes",
           "6": "yes",
-          "7": "no",
+          "7": "yes",
           "8": "no",
           "9": "no",
           "10": "yes",
@@ -318,7 +318,7 @@
         }
       }
     },
-    "update": "19.12.2026 05:18",
+    "update": "19.12.2026 05:27",
     "today": 1797631200
   },
   "preset": {
@@ -2695,7 +2695,7 @@
         }
       }
     },
-    "updateFact": "19.12.2026 05:18"
+    "updateFact": "19.12.2026 05:27"
   },
   "attention": {
     "text": "Ми проводимо технічні роботи, деякі сервіси тимчасово недоступні. Повідомляйте про відсутність світла в чат-боті Viber або Telegram"
@@ -2705,12 +2705,12 @@
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2026-12-19T03:31:03.700Z",
-    "attempt": 63754
+    "at": "2026-12-19T03:35:43.543Z",
+    "attempt": 63755
   },
   "meta": {
     "schemaVersion": "1.0.0",
-    "contentHash": "5e45abcf7aa373d86f3162f3a76fc8f3d05261ca08cc5c54a53009e6b6ebd126",
+    "contentHash": "76b6a5771334534c716d79dddd4cc7469ed200c13fe6e4ca1342982f278baa8d",
     "attentionHash": "28467b66624af88f197c634e6d3e6c43c8438f290e0c5fcba88e5fa8155960d9"
   },
   "regionAffiliation": "Одеса та обл."
