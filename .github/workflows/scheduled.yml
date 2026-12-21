@@ -1,6 +1,6 @@
 name: Scheduled Pipeline
 permissions:
-  contents: write
+  contents: read
 
 # Serialize runs per ref: a run must plan against the last published JSON and image state.
 # queue: max keeps at most one pending run, so a newer trigger replaces a stale queued run
@@ -229,6 +229,8 @@ jobs:
       needs.fetch-and-parse.result == 'success' &&
       (needs.fetch-and-parse.outputs.has_changes == 'true' ||
        needs.fetch-and-parse.outputs.regions != '[]')
+    permissions:
+      contents: write
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
