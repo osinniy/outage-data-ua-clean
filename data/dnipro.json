@@ -7309,12 +7309,12 @@
     "text": "Ми проводимо технічні роботи, деякі сервіси тимчасово недоступні. Повідомляйте про відсутність світла в чат-боті Viber або Telegram"
   },
   "lastUpdateStatus": {
-    "status": "parsed",
-    "ok": true,
-    "code": 200,
-    "message": null,
-    "at": "2026-12-23T15:30:50.976Z",
-    "attempt": 65042
+    "status": "error",
+    "ok": false,
+    "code": 422,
+    "message": "Marker `DisconSchedule.fact =` not found in /home/runner/work/outage-data-ua-clean/outage-data-ua-clean/outputs/dnipro.html",
+    "at": "2026-12-23T15:36:02.940Z",
+    "attempt": 65043
   },
   "meta": {
     "schemaVersion": "1.0.0",
