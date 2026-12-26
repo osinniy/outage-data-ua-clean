@@ -1,6 +1,6 @@
 {
   "regionId": "odesa",
-  "lastUpdated": "2026-12-25T23:50:45.289Z",
+  "lastUpdated": "2026-12-26T00:01:21.450Z",
   "fact": {
     "data": [],
     "update": "25.12.2026 17:41",
@@ -2386,12 +2386,12 @@
     "text": "Ми проводимо технічні роботи, деякі сервіси тимчасово недоступні. Повідомляйте про відсутність світла в чат-боті Viber або Telegram"
   },
   "lastUpdateStatus": {
-    "status": "error",
-    "ok": false,
-    "code": 422,
-    "message": "Marker `DisconSchedule.fact =` not found in /home/runner/work/outage-data-ua-clean/outage-data-ua-clean/outputs/odesa.html",
-    "at": "2026-12-25T23:55:47.771Z",
-    "attempt": 65714
+    "status": "parsed",
+    "ok": true,
+    "code": 200,
+    "message": null,
+    "at": "2026-12-26T00:01:21.449Z",
+    "attempt": 65715
   },
   "meta": {
     "schemaVersion": "1.0.0",
