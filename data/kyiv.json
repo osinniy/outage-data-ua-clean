@@ -1,6 +1,6 @@
 {
   "regionId": "kyiv",
-  "lastUpdated": "2026-12-27T02:20:50.237Z",
+  "lastUpdated": "2026-12-27T02:30:46.623Z",
   "fact": {
     "data": {
       "1798322400": {
@@ -13993,12 +13993,12 @@
     "text": "За наказом НЕК Укренерго 27.12 діють стабілізаційні відключення електроенергії.\nІндивідуальні графіки за адресою доступні на сайті."
   },
   "lastUpdateStatus": {
-    "status": "error",
-    "ok": false,
-    "code": 422,
-    "message": "Marker `DisconSchedule.fact =` not found in /home/runner/work/outage-data-ua-clean/outage-data-ua-clean/outputs/kyiv.html",
-    "at": "2026-12-27T02:25:42.705Z",
-    "attempt": 66019
+    "status": "parsed",
+    "ok": true,
+    "code": 200,
+    "message": null,
+    "at": "2026-12-27T02:30:46.623Z",
+    "attempt": 66020
   },
   "meta": {
     "schemaVersion": "1.0.0",
