@@ -1,6 +1,6 @@
 {
   "regionId": "dnipro",
-  "lastUpdated": "2026-12-28T10:01:16.081Z",
+  "lastUpdated": "2026-12-28T10:10:55.855Z",
   "fact": {
     "data": {
       "1798408800": {
@@ -7309,12 +7309,12 @@
     "text": "Ми проводимо технічні роботи, деякі сервіси тимчасово недоступні. Повідомляйте про відсутність світла в чат-боті Viber або Telegram"
   },
   "lastUpdateStatus": {
-    "status": "error",
-    "ok": false,
-    "code": 422,
-    "message": "Marker `DisconSchedule.fact =` not found in /home/runner/work/outage-data-ua-clean/outage-data-ua-clean/outputs/dnipro.html",
-    "at": "2026-12-28T10:06:01.242Z",
-    "attempt": 66390
+    "status": "parsed",
+    "ok": true,
+    "code": 200,
+    "message": null,
+    "at": "2026-12-28T10:10:55.854Z",
+    "attempt": 66391
   },
   "meta": {
     "schemaVersion": "1.0.0",
