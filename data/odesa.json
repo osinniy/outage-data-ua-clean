@@ -1,6 +1,6 @@
 {
   "regionId": "odesa",
-  "lastUpdated": "2026-12-28T15:15:41.915Z",
+  "lastUpdated": "2026-12-28T15:20:45.958Z",
   "fact": {
     "data": {
       "1798408800": {
@@ -3019,8 +3019,8 @@
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2026-12-28T15:15:41.915Z",
-    "attempt": 66451
+    "at": "2026-12-28T15:20:45.958Z",
+    "attempt": 66452
   },
   "meta": {
     "schemaVersion": "1.0.0",
