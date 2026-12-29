@@ -1,6 +1,6 @@
 {
   "regionId": "kyiv",
-  "lastUpdated": "2026-12-29T09:05:38.964Z",
+  "lastUpdated": "2026-12-29T09:25:41.403Z",
   "fact": {
     "data": {
       "1798495200": {
@@ -13993,12 +13993,12 @@
     "text": "За наказом НЕК Укренерго введені екстрені відключення електроенергії.\nГрафіки відключень при цьому не діють. Будь ласка, розумно споживайте електроенергію, щоб допомогти стабілізувати енергосистему."
   },
   "lastUpdateStatus": {
-    "status": "error",
-    "ok": false,
-    "code": 422,
-    "message": "Marker `DisconSchedule.fact =` not found in /home/runner/work/outage-data-ua-clean/outage-data-ua-clean/outputs/kyiv.html",
-    "at": "2026-12-29T09:15:50.740Z",
-    "attempt": 66667
+    "status": "parsed",
+    "ok": true,
+    "code": 200,
+    "message": null,
+    "at": "2026-12-29T09:25:41.402Z",
+    "attempt": 66668
   },
   "meta": {
     "schemaVersion": "1.0.0",
