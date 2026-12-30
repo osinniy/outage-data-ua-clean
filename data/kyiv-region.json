@@ -2705,8 +2705,8 @@
     "ok": false,
     "code": 422,
     "message": "Marker `DisconSchedule.fact =` not found in /home/runner/work/outage-data-ua-clean/outage-data-ua-clean/outputs/kyiv-region.html",
-    "at": "2026-12-30T04:41:05.518Z",
-    "attempt": 66901
+    "at": "2026-12-30T04:46:04.852Z",
+    "attempt": 66902
   },
   "meta": {
     "schemaVersion": "1.0.0",
