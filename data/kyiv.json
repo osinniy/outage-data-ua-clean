@@ -1,6 +1,6 @@
 {
   "regionId": "kyiv",
-  "lastUpdated": "2026-12-30T22:11:05.500Z",
+  "lastUpdated": "2026-12-30T22:16:13.730Z",
   "fact": {
     "data": {
       "1798668000": {
@@ -1566,7 +1566,7 @@
         }
       }
     },
-    "update": "31.12.2026 00:11",
+    "update": "31.12.2026 00:16",
     "today": 1798668000
   },
   "preset": {
@@ -2437,7 +2437,7 @@
         "7": {}
       }
     },
-    "updateFact": "31.12.2026 00:11"
+    "updateFact": "31.12.2026 00:16"
   },
   "attention": {
     "text": "Статус екстрених відключень суперечливий. Графік може не діяти."
@@ -2447,15 +2447,15 @@
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2026-12-30T22:11:05.501Z",
-    "attempt": 67112
+    "at": "2026-12-30T22:16:13.731Z",
+    "attempt": 67113
   },
   "meta": {
     "schemaVersion": "1.0.0",
     "fallback": true,
     "emergency": null,
     "bulletin": "cleared",
-    "contentHash": "0ff24c65f89ce91b4a4d6c66072f1e6811d879177817ed48f3cc05fe18ec2ae6",
+    "contentHash": "a4ddb830e129d287f083d41f1532f93ce261680c150244eeef7dba0ae599cbec",
     "attentionHash": "02a453fb49c07f19eca95f0346776ac6ab61b6b1e9a8068c00dbf2cbc10911bf"
   },
   "regionAffiliation": "м. Київ"
