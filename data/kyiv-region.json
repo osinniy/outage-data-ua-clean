@@ -1,6 +1,6 @@
 {
   "regionId": "kyiv-region",
-  "lastUpdated": "2026-12-30T23:21:16.976Z",
+  "lastUpdated": "2026-12-30T23:26:06.464Z",
   "fact": {
     "data": {
       "1798668000": {
@@ -87,7 +87,7 @@
           "2": "no",
           "3": "no",
           "4": "no",
-          "5": "no",
+          "5": "yes",
           "6": "no",
           "7": "no",
           "8": "no",
@@ -110,7 +110,7 @@
         },
         "GPV3.1": {
           "1": "first",
-          "2": "second",
+          "2": "yes",
           "3": "yes",
           "4": "second",
           "5": "no",
@@ -136,7 +136,7 @@
         },
         "GPV3.2": {
           "1": "first",
-          "2": "second",
+          "2": "yes",
           "3": "yes",
           "4": "second",
           "5": "no",
@@ -240,12 +240,12 @@
         },
         "GPV5.2": {
           "1": "no",
-          "2": "no",
-          "3": "no",
-          "4": "no",
+          "2": "yes",
+          "3": "yes",
+          "4": "second",
           "5": "yes",
           "6": "yes",
-          "7": "yes",
+          "7": "no",
           "8": "no",
           "9": "no",
           "10": "no",
@@ -268,7 +268,7 @@
           "1": "no",
           "2": "no",
           "3": "no",
-          "4": "no",
+          "4": "first",
           "5": "yes",
           "6": "no",
           "7": "no",
@@ -294,10 +294,10 @@
           "1": "no",
           "2": "no",
           "3": "no",
-          "4": "no",
+          "4": "first",
           "5": "yes",
           "6": "first",
-          "7": "no",
+          "7": "yes",
           "8": "no",
           "9": "no",
           "10": "no",
@@ -318,7 +318,7 @@
         }
       }
     },
-    "update": "31.12.2026 01:21",
+    "update": "31.12.2026 01:26",
     "today": 1798668000
   },
   "preset": {
@@ -595,7 +595,7 @@
         "7": {}
       }
     },
-    "updateFact": "31.12.2026 01:21"
+    "updateFact": "31.12.2026 01:26"
   },
   "attention": {
     "text": "Відновлено планові графіки. Резервні дані."
@@ -605,15 +605,15 @@
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2026-12-30T23:21:16.976Z",
-    "attempt": 67125
+    "at": "2026-12-30T23:26:06.464Z",
+    "attempt": 67126
   },
   "meta": {
     "schemaVersion": "1.0.0",
     "fallback": true,
     "emergency": false,
     "bulletin": "cleared",
-    "contentHash": "abc45ba7e423057d4ef7f05e0690044416e4080f60909eb7fac7b6033aee4337",
+    "contentHash": "9ba5ec25f685fa34d422e71785e117c2389e2f4f88f507f6c6dc2074395cdb41",
     "attentionHash": "46de2e143a4e8371eb7e2ad0ddcb5223175da0149b514fc5ab95ffde3456cc51"
   },
   "regionAffiliation": "Київська обл."
