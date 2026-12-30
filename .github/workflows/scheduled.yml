@@ -99,6 +99,8 @@ jobs:
 
       - name: Parse DisconSchedule.fact into JSON per region (skip failures)
         shell: bash
+        env:
+          REGIONAL_BACKUP_CONFIG: ${{ secrets.REGIONAL_BACKUP_CONFIG }}
         run: |
           set -euo pipefail
           echo "[INFO] Parsing outputs/*.html into data/*.json via Node batch parser"

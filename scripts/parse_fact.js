@@ -15,6 +15,7 @@
 const fs = require('fs');
 const path = require('path');
 const crypto = require('crypto');
+const { loadBackup, expectedGroups } = require('./lib/backup');
 
 function parseArgs(argv) {
   const args = {};
@@ -303,6 +304,72 @@ function buildOutput(regionId, factObj, presetObj, attentionText) {
   };
 }
 
+const validFactStates = new Set(['yes', 'no', 'maybe', 'first', 'second', 'mfirst', 'msecond']);
+
+// Strict primary parse first, backup only on failure. The backup is fully
+// validated before anything is written, so a bad recovery keeps the
+// previous publication untouched (the caller then records the 422).
+function validateBackup(parsed, regionId) {
+  const groups = expectedGroups[regionId];
+  if (!groups || !isObject(parsed) || !isObject(parsed.fact) || !isObject(parsed.preset) ||
+      typeof parsed.attention !== 'string' || !isObject(parsed.backup)) return false;
+  if (typeof parsed.fact.update !== 'string' || !/^\d{2}\.\d{2}\.\d{4} \d{2}:\d{2}$/.test(parsed.fact.update)) return false;
+  const todayGroups = parsed.fact.data?.[String(parsed.fact.today)];
+  if (!isObject(todayGroups) || Object.keys(todayGroups).length !== groups.length) return false;
+  return groups.every(g => {
+    const hours = todayGroups['GPV' + g];
+    return isObject(hours) && Object.keys(hours).length === 24 &&
+      Array.from({ length: 24 }, (_, i) => validFactStates.has(hours[String(i + 1)])).every(Boolean);
+  });
+}
+
+async function tryBackupOutput(regionId, args) {
+  const config = process.env.REGIONAL_BACKUP_CONFIG;
+  if (!config || !String(config).trim()) return null;
+  let parsed;
+  let existing;
+  try {
+    existing = loadExisting(args.output);
+    parsed = await loadBackup(regionId, config, undefined, existing?.preset);
+  } catch (_) {
+    console.warn('[WARN] Backup unavailable or invalid');
+    return null;
+  }
+  if (!validateBackup(parsed, regionId)) {
+    console.warn('[WARN] Backup unavailable or invalid');
+    return null;
+  }
+  const outObj = buildOutput(regionId, parsed.fact, parsed.preset, parsed.attention);
+  outObj.meta = {
+    schemaVersion: outObj.meta.schemaVersion,
+    fallback: true,
+    emergency: parsed.backup.emergency,
+    bulletin: parsed.backup.bulletin,
+    contentHash: sha256(JSON.stringify(parsed.fact) + '|' + JSON.stringify(parsed.preset)),
+    attentionHash: outObj.meta.attentionHash,
+  };
+  // Same merges as the primary path: regionAffiliation and attempt counter.
+  if (existing && typeof existing.regionAffiliation === 'string' && existing.regionAffiliation.trim()) {
+    outObj.regionAffiliation = existing.regionAffiliation.trim();
+  } else if (!('regionAffiliation' in outObj)) {
+    outObj.regionAffiliation = null;
+  }
+  const prevAttempt = (existing && existing.lastUpdateStatus && typeof existing.lastUpdateStatus.attempt === 'number') ? existing.lastUpdateStatus.attempt : 0;
+  outObj.lastUpdateStatus = {
+    status: 'parsed',
+    ok: true,
+    code: 200,
+    message: null,
+    at: isoNow(),
+    attempt: prevAttempt + 1,
+  };
+  const jsonText = args.pretty ? JSON.stringify(outObj, null, 2) : JSON.stringify(outObj);
+  writeFileAtomic(args.output, jsonText);
+  logFactSummary(regionId, parsed.fact);
+  console.log(`[OK] Parsed ${args.region} → ${args.output} (backup fallback, bytes=${jsonText.length})`);
+  return outObj;
+}
+
 function updateMetaFromExisting(existing, now) {
   if (!existing) return;
   // Preserve fileCreated if present
@@ -310,7 +377,7 @@ function updateMetaFromExisting(existing, now) {
   return now;
 }
 
-function main() {
+async function main() {
   const args = parseArgs(process.argv);
   if (!args.region || !args.input || !args.output) {
     console.error('[ERROR] Usage: --region <id> --in <input.html> --out <output.json> [--upstream <url>] [--pretty]');
@@ -332,6 +399,7 @@ function main() {
   const factExt = extractDisconObject(html, 'fact');
   if (factExt.error) {
     console.error('[WARN] ' + factExt.error + ` in ${args.input}`);
+    if (await tryBackupOutput(regionId, args)) return;
     const existing = loadExisting(args.output);
     const errObj = updateStatusOnError(existing, regionId, null, 422, factExt.error + ` in ${args.input}`);
     const jsonText = args.pretty ? JSON.stringify(errObj, null, 2) : JSON.stringify(errObj);
@@ -345,6 +413,7 @@ function main() {
   const factParsed = tryParseObject(factExt.jsonLike);
   if (factParsed.error) {
     console.error('[WARN] ' + factParsed.error + ` in ${args.input}`);
+    if (await tryBackupOutput(regionId, args)) return;
     const existing = loadExisting(args.output);
     const errObj = updateStatusOnError(existing, regionId, null, 422, factParsed.error + ` in ${args.input}`);
     const jsonText = args.pretty ? JSON.stringify(errObj, null, 2) : JSON.stringify(errObj);
@@ -399,9 +468,7 @@ function main() {
 }
 
 if (require.main === module) {
-  try {
-    main();
-  } catch (e) {
+  main().catch(e => {
     console.error('[WARN] parse_fact crashed: ' + e.message);
     // On crash, also update status in output file if possible
     try {
@@ -416,5 +483,5 @@ if (require.main === module) {
       }
     } catch (_) {}
     process.exit(0);
-  }
+  });
 }
