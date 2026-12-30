@@ -1,6 +1,6 @@
 {
   "regionId": "kyiv",
-  "lastUpdated": "2026-12-30T22:16:13.730Z",
+  "lastUpdated": "2026-12-30T22:21:19.105Z",
   "fact": {
     "data": {
       "1798668000": {
@@ -1566,7 +1566,7 @@
         }
       }
     },
-    "update": "31.12.2026 00:16",
+    "update": "31.12.2026 00:21",
     "today": 1798668000
   },
   "preset": {
@@ -2437,26 +2437,26 @@
         "7": {}
       }
     },
-    "updateFact": "31.12.2026 00:16"
+    "updateFact": "31.12.2026 00:21"
   },
   "attention": {
-    "text": "Статус екстрених відключень суперечливий. Графік може не діяти."
+    "text": "Відновлено планові графіки. Резервні дані."
   },
   "lastUpdateStatus": {
     "status": "parsed",
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2026-12-30T22:16:13.731Z",
-    "attempt": 67113
+    "at": "2026-12-30T22:21:19.105Z",
+    "attempt": 67114
   },
   "meta": {
     "schemaVersion": "1.0.0",
     "fallback": true,
-    "emergency": null,
+    "emergency": false,
     "bulletin": "cleared",
-    "contentHash": "a4ddb830e129d287f083d41f1532f93ce261680c150244eeef7dba0ae599cbec",
-    "attentionHash": "02a453fb49c07f19eca95f0346776ac6ab61b6b1e9a8068c00dbf2cbc10911bf"
+    "contentHash": "7648ba0c1b765bc2181fc12d79ebf9bb5081b1daf693306eba4bbc25114b55b0",
+    "attentionHash": "46de2e143a4e8371eb7e2ad0ddcb5223175da0149b514fc5ab95ffde3456cc51"
   },
   "regionAffiliation": "м. Київ"
 }
