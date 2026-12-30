@@ -1,6 +1,6 @@
 {
   "regionId": "odesa",
-  "lastUpdated": "2026-12-30T21:36:23.936Z",
+  "lastUpdated": "2026-12-30T21:41:08.285Z",
   "fact": {
     "data": {
       "1798581600": {
@@ -318,7 +318,7 @@
         }
       }
     },
-    "update": "30.12.2026 23:36",
+    "update": "30.12.2026 23:41",
     "today": 1798581600
   },
   "preset": {
@@ -595,7 +595,7 @@
         "7": {}
       }
     },
-    "updateFact": "30.12.2026 23:36"
+    "updateFact": "30.12.2026 23:41"
   },
   "attention": {
     "text": "Екстрені відключення. Плановий графік не діє."
@@ -605,15 +605,15 @@
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2026-12-30T21:36:23.937Z",
-    "attempt": 67104
+    "at": "2026-12-30T21:41:08.285Z",
+    "attempt": 67105
   },
   "meta": {
     "schemaVersion": "1.0.0",
     "fallback": true,
     "emergency": true,
     "bulletin": "active",
-    "contentHash": "83b6e8afaf6151aad4a1322c755361c3c45ee16cb6605bbfa648b74f1431d436",
+    "contentHash": "707934c00ee813a229a3baafbf867f5570076638bd56fa708972bcd41d793441",
     "attentionHash": "125899a4ec3dd01f45cde653636cc173066c1c474a1fe91a821c0953a2a82c4d"
   },
   "regionAffiliation": "Одеса та обл."
