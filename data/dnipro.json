@@ -1,6 +1,6 @@
 {
   "regionId": "dnipro",
-  "lastUpdated": "2026-12-31T07:16:11.321Z",
+  "lastUpdated": "2026-12-31T07:41:12.499Z",
   "fact": {
     "data": {
       "1798668000": {
@@ -326,10 +326,10 @@
           "7": "yes",
           "8": "yes",
           "9": "yes",
-          "10": "no",
-          "11": "no",
-          "12": "no",
-          "13": "no",
+          "10": "yes",
+          "11": "yes",
+          "12": "yes",
+          "13": "yes",
           "14": "yes",
           "15": "yes",
           "16": "yes",
@@ -381,11 +381,11 @@
           "10": "yes",
           "11": "yes",
           "12": "yes",
-          "13": "second",
-          "14": "no",
-          "15": "no",
-          "16": "no",
-          "17": "first",
+          "13": "yes",
+          "14": "yes",
+          "15": "yes",
+          "16": "yes",
+          "17": "yes",
           "18": "yes",
           "19": "yes",
           "20": "yes",
@@ -463,10 +463,10 @@
           "14": "yes",
           "15": "yes",
           "16": "yes",
-          "17": "no",
-          "18": "no",
-          "19": "no",
-          "20": "no",
+          "17": "yes",
+          "18": "yes",
+          "19": "yes",
+          "20": "yes",
           "21": "yes",
           "22": "yes",
           "23": "yes",
@@ -474,7 +474,7 @@
         }
       }
     },
-    "update": "31.12.2026 09:16",
+    "update": "31.12.2026 09:41",
     "today": 1798668000
   },
   "preset": {
@@ -1003,25 +1003,25 @@
         "7": {}
       }
     },
-    "updateFact": "31.12.2026 09:16"
+    "updateFact": "31.12.2026 09:41"
   },
   "attention": {
     "text": "Екстрені відключення. Плановий графік не діє."
   },
   "lastUpdateStatus": {
-    "status": "error",
-    "ok": false,
-    "code": 422,
-    "message": "Marker `DisconSchedule.fact =` not found in /home/runner/work/outage-data-ua-clean/outage-data-ua-clean/outputs/dnipro.html",
-    "at": "2026-12-31T07:36:15.048Z",
-    "attempt": 67225
+    "status": "parsed",
+    "ok": true,
+    "code": 200,
+    "message": null,
+    "at": "2026-12-31T07:41:12.499Z",
+    "attempt": 67226
   },
   "meta": {
     "schemaVersion": "1.0.0",
     "fallback": true,
     "emergency": true,
     "bulletin": "active",
-    "contentHash": "b27edb2ec2aaf83b8d4ac1addb16eddf23e5df30a58a4ed8193a734520520b21",
+    "contentHash": "5c78fb69ec598ee7da5d589801421c732168b3fa8d0f68108c003771caf3950e",
     "attentionHash": "125899a4ec3dd01f45cde653636cc173066c1c474a1fe91a821c0953a2a82c4d"
   },
   "regionAffiliation": "Дніпро та обл."
