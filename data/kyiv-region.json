@@ -1,6 +1,6 @@
 {
   "regionId": "kyiv-region",
-  "lastUpdated": "2026-12-31T00:21:07.635Z",
+  "lastUpdated": "2026-12-31T00:26:08.175Z",
   "fact": {
     "data": {
       "1798668000": {
@@ -60,7 +60,7 @@
           "1": "no",
           "2": "no",
           "3": "no",
-          "4": "no",
+          "4": "first",
           "5": "no",
           "6": "no",
           "7": "no",
@@ -86,7 +86,7 @@
           "1": "no",
           "2": "no",
           "3": "no",
-          "4": "no",
+          "4": "first",
           "5": "yes",
           "6": "no",
           "7": "no",
@@ -218,7 +218,7 @@
           "3": "no",
           "4": "no",
           "5": "yes",
-          "6": "yes",
+          "6": "first",
           "7": "yes",
           "8": "no",
           "9": "no",
@@ -242,9 +242,9 @@
           "1": "no",
           "2": "yes",
           "3": "yes",
-          "4": "second",
+          "4": "yes",
           "5": "yes",
-          "6": "yes",
+          "6": "no",
           "7": "no",
           "8": "no",
           "9": "no",
@@ -268,10 +268,10 @@
           "1": "no",
           "2": "no",
           "3": "no",
-          "4": "first",
+          "4": "no",
           "5": "yes",
-          "6": "no",
-          "7": "no",
+          "6": "yes",
+          "7": "yes",
           "8": "no",
           "9": "no",
           "10": "no",
@@ -294,10 +294,10 @@
           "1": "no",
           "2": "no",
           "3": "no",
-          "4": "first",
+          "4": "no",
           "5": "yes",
-          "6": "first",
-          "7": "yes",
+          "6": "yes",
+          "7": "no",
           "8": "no",
           "9": "no",
           "10": "no",
@@ -318,7 +318,7 @@
         }
       }
     },
-    "update": "31.12.2026 02:21",
+    "update": "31.12.2026 02:26",
     "today": 1798668000
   },
   "preset": {
@@ -595,7 +595,7 @@
         "7": {}
       }
     },
-    "updateFact": "31.12.2026 02:21"
+    "updateFact": "31.12.2026 02:26"
   },
   "attention": {
     "text": "Відновлено планові графіки. Резервні дані."
@@ -605,15 +605,15 @@
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2026-12-31T00:21:07.636Z",
-    "attempt": 67137
+    "at": "2026-12-31T00:26:08.176Z",
+    "attempt": 67138
   },
   "meta": {
     "schemaVersion": "1.0.0",
     "fallback": true,
     "emergency": false,
     "bulletin": "cleared",
-    "contentHash": "72969142b8d0c0b79d195cab0c0f97c0731f4f30b8ac5163f810882886acde7d",
+    "contentHash": "61c33135fcce896fcadadbc4a63a654819ef3ad7910e0499891ba750d6ecf865",
     "attentionHash": "46de2e143a4e8371eb7e2ad0ddcb5223175da0149b514fc5ab95ffde3456cc51"
   },
   "regionAffiliation": "Київська обл."
