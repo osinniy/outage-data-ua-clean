@@ -1,6 +1,6 @@
 {
   "regionId": "dnipro",
-  "lastUpdated": "2026-12-31T09:56:04.890Z",
+  "lastUpdated": "2026-12-31T10:01:40.068Z",
   "fact": {
     "data": {
       "1798668000": {
@@ -474,7 +474,7 @@
         }
       }
     },
-    "update": "31.12.2026 11:56",
+    "update": "31.12.2026 12:01",
     "today": 1798668000
   },
   "preset": {
@@ -1003,7 +1003,7 @@
         "7": {}
       }
     },
-    "updateFact": "31.12.2026 11:56"
+    "updateFact": "31.12.2026 12:01"
   },
   "attention": {
     "text": "Екстрені відключення. Плановий графік не діє."
@@ -1013,15 +1013,15 @@
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2026-12-31T09:56:04.891Z",
-    "attempt": 67253
+    "at": "2026-12-31T10:01:40.069Z",
+    "attempt": 67254
   },
   "meta": {
     "schemaVersion": "1.0.0",
     "fallback": true,
     "emergency": true,
     "bulletin": "active",
-    "contentHash": "679f0318e0dc1649c1d4996a5c061855c8d77617b4c697f795f6653e09238e7a",
+    "contentHash": "d9233fd0fbd15073d8ac1180acd4c6faf2d087d024d3b24bdf0968bd63fb650e",
     "attentionHash": "125899a4ec3dd01f45cde653636cc173066c1c474a1fe91a821c0953a2a82c4d"
   },
   "regionAffiliation": "Дніпро та обл."
