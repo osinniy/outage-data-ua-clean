@@ -1,6 +1,6 @@
 {
   "regionId": "kyiv-region",
-  "lastUpdated": "2026-12-31T20:21:05.824Z",
+  "lastUpdated": "2026-12-31T20:26:02.461Z",
   "fact": {
     "data": {
       "1798668000": {
@@ -131,7 +131,7 @@
           "20": "no",
           "21": "first",
           "22": "yes",
-          "23": "second",
+          "23": "yes",
           "24": "no"
         },
         "GPV3.2": {
@@ -157,7 +157,7 @@
           "20": "no",
           "21": "no",
           "22": "first",
-          "23": "second",
+          "23": "yes",
           "24": "no"
         },
         "GPV4.1": {
@@ -183,7 +183,7 @@
           "20": "no",
           "21": "no",
           "22": "first",
-          "23": "second",
+          "23": "yes",
           "24": "yes"
         },
         "GPV4.2": {
@@ -209,7 +209,7 @@
           "20": "no",
           "21": "no",
           "22": "no",
-          "23": "second",
+          "23": "yes",
           "24": "yes"
         },
         "GPV5.1": {
@@ -632,7 +632,7 @@
         }
       }
     },
-    "update": "31.12.2026 22:21",
+    "update": "31.12.2026 22:26",
     "today": 1798668000
   },
   "preset": {
@@ -909,7 +909,7 @@
         "7": {}
       }
     },
-    "updateFact": "31.12.2026 22:21"
+    "updateFact": "31.12.2026 22:26"
   },
   "attention": {
     "text": "Відновлено планові графіки. Резервні дані."
@@ -919,15 +919,15 @@
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2026-12-31T20:21:05.824Z",
-    "attempt": 67377
+    "at": "2026-12-31T20:26:02.462Z",
+    "attempt": 67378
   },
   "meta": {
     "schemaVersion": "1.0.0",
     "fallback": true,
     "emergency": false,
     "bulletin": "cleared",
-    "contentHash": "123cb2ac1599bb3f9eb6544aa2a40876460eaff8e9c3f921ee736c184b5dc7e3",
+    "contentHash": "f08f84a87b592f2cb18f51185a67a4ff607d64df0b6d92dff63503b7728bea0e",
     "attentionHash": "46de2e143a4e8371eb7e2ad0ddcb5223175da0149b514fc5ab95ffde3456cc51"
   },
   "regionAffiliation": "Київська обл."
