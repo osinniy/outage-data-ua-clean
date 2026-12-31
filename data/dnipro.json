@@ -1009,12 +1009,12 @@
     "text": "Екстрені відключення. Плановий графік не діє."
   },
   "lastUpdateStatus": {
-    "status": "parsed",
-    "ok": true,
-    "code": 200,
-    "message": null,
-    "at": "2026-12-31T06:41:09.623Z",
-    "attempt": 67214
+    "status": "error",
+    "ok": false,
+    "code": 422,
+    "message": "Marker `DisconSchedule.fact =` not found in /home/runner/work/outage-data-ua-clean/outage-data-ua-clean/outputs/dnipro.html",
+    "at": "2026-12-31T06:46:09.273Z",
+    "attempt": 67215
   },
   "meta": {
     "schemaVersion": "1.0.0",
