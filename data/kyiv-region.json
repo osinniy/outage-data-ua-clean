@@ -1,6 +1,6 @@
 {
   "regionId": "kyiv-region",
-  "lastUpdated": "2026-12-31T20:06:11.072Z",
+  "lastUpdated": "2026-12-31T20:11:07.451Z",
   "fact": {
     "data": {
       "1798668000": {
@@ -209,7 +209,7 @@
           "20": "no",
           "21": "no",
           "22": "no",
-          "23": "no",
+          "23": "second",
           "24": "yes"
         },
         "GPV5.1": {
@@ -467,7 +467,7 @@
           "16": "no",
           "17": "no",
           "18": "no",
-          "19": "first",
+          "19": "yes",
           "20": "yes",
           "21": "yes",
           "22": "second",
@@ -479,9 +479,9 @@
           "2": "no",
           "3": "no",
           "4": "no",
-          "5": "no",
-          "6": "no",
-          "7": "no",
+          "5": "first",
+          "6": "yes",
+          "7": "yes",
           "8": "yes",
           "9": "yes",
           "10": "yes",
@@ -490,10 +490,10 @@
           "13": "no",
           "14": "no",
           "15": "no",
-          "16": "yes",
-          "17": "yes",
-          "18": "second",
-          "19": "yes",
+          "16": "no",
+          "17": "no",
+          "18": "no",
+          "19": "first",
           "20": "yes",
           "21": "yes",
           "22": "no",
@@ -505,9 +505,9 @@
           "2": "no",
           "3": "no",
           "4": "no",
-          "5": "first",
-          "6": "yes",
-          "7": "yes",
+          "5": "no",
+          "6": "no",
+          "7": "no",
           "8": "first",
           "9": "yes",
           "10": "yes",
@@ -516,9 +516,9 @@
           "13": "no",
           "14": "no",
           "15": "no",
-          "16": "no",
-          "17": "no",
-          "18": "first",
+          "16": "yes",
+          "17": "yes",
+          "18": "yes",
           "19": "yes",
           "20": "yes",
           "21": "yes",
@@ -632,7 +632,7 @@
         }
       }
     },
-    "update": "31.12.2026 22:06",
+    "update": "31.12.2026 22:11",
     "today": 1798668000
   },
   "preset": {
@@ -909,7 +909,7 @@
         "7": {}
       }
     },
-    "updateFact": "31.12.2026 22:06"
+    "updateFact": "31.12.2026 22:11"
   },
   "attention": {
     "text": "Відновлено планові графіки. Резервні дані."
@@ -919,15 +919,15 @@
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2026-12-31T20:06:11.072Z",
-    "attempt": 67374
+    "at": "2026-12-31T20:11:07.451Z",
+    "attempt": 67375
   },
   "meta": {
     "schemaVersion": "1.0.0",
     "fallback": true,
     "emergency": false,
     "bulletin": "cleared",
-    "contentHash": "95df1d279ee73fe8a538d48a8c6d9cfbfa4a01ec4d2dce7eed0b38ad2491fb79",
+    "contentHash": "866bddd82465dcf144d61e1c01aece6b806c9257a3f74b4e4af1c9d5aed8764c",
     "attentionHash": "46de2e143a4e8371eb7e2ad0ddcb5223175da0149b514fc5ab95ffde3456cc51"
   },
   "regionAffiliation": "Київська обл."
