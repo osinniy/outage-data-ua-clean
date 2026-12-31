@@ -1,6 +1,6 @@
 {
   "regionId": "kyiv-region",
-  "lastUpdated": "2026-12-31T00:56:15.673Z",
+  "lastUpdated": "2026-12-31T01:01:26.942Z",
   "fact": {
     "data": {
       "1798668000": {
@@ -88,7 +88,7 @@
           "3": "no",
           "4": "first",
           "5": "yes",
-          "6": "no",
+          "6": "yes",
           "7": "no",
           "8": "no",
           "9": "no",
@@ -219,7 +219,7 @@
           "4": "no",
           "5": "yes",
           "6": "yes",
-          "7": "yes",
+          "7": "second",
           "8": "no",
           "9": "no",
           "10": "no",
@@ -244,8 +244,8 @@
           "3": "yes",
           "4": "yes",
           "5": "yes",
-          "6": "no",
-          "7": "no",
+          "6": "yes",
+          "7": "second",
           "8": "no",
           "9": "no",
           "10": "no",
@@ -297,7 +297,7 @@
           "4": "no",
           "5": "yes",
           "6": "yes",
-          "7": "no",
+          "7": "yes",
           "8": "no",
           "9": "no",
           "10": "no",
@@ -318,7 +318,7 @@
         }
       }
     },
-    "update": "31.12.2026 02:56",
+    "update": "31.12.2026 03:01",
     "today": 1798668000
   },
   "preset": {
@@ -595,7 +595,7 @@
         "7": {}
       }
     },
-    "updateFact": "31.12.2026 02:56"
+    "updateFact": "31.12.2026 03:01"
   },
   "attention": {
     "text": "Відновлено планові графіки. Резервні дані."
@@ -605,15 +605,15 @@
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2026-12-31T00:56:15.673Z",
-    "attempt": 67144
+    "at": "2026-12-31T01:01:26.943Z",
+    "attempt": 67145
   },
   "meta": {
     "schemaVersion": "1.0.0",
     "fallback": true,
     "emergency": false,
     "bulletin": "cleared",
-    "contentHash": "8b946f65a4d1cd5984188507ffb007311382457b7f93fb0bce4e696b3bce2370",
+    "contentHash": "a73f9494460b59320165d6f530630e60a71ce41c872d0fb5730eaab72a61453f",
     "attentionHash": "46de2e143a4e8371eb7e2ad0ddcb5223175da0149b514fc5ab95ffde3456cc51"
   },
   "regionAffiliation": "Київська обл."
