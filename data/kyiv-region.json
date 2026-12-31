@@ -1,6 +1,6 @@
 {
   "regionId": "kyiv-region",
-  "lastUpdated": "2026-12-31T00:36:12.134Z",
+  "lastUpdated": "2026-12-31T00:41:16.739Z",
   "fact": {
     "data": {
       "1798668000": {
@@ -318,7 +318,7 @@
         }
       }
     },
-    "update": "31.12.2026 02:36",
+    "update": "31.12.2026 02:41",
     "today": 1798668000
   },
   "preset": {
@@ -595,7 +595,7 @@
         "7": {}
       }
     },
-    "updateFact": "31.12.2026 02:36"
+    "updateFact": "31.12.2026 02:41"
   },
   "attention": {
     "text": "Відновлено планові графіки. Резервні дані."
@@ -605,15 +605,15 @@
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2026-12-31T00:36:12.135Z",
-    "attempt": 67140
+    "at": "2026-12-31T00:41:16.740Z",
+    "attempt": 67141
   },
   "meta": {
     "schemaVersion": "1.0.0",
     "fallback": true,
     "emergency": false,
     "bulletin": "cleared",
-    "contentHash": "465a2140b7ea38ff7e0e5ae8a2d9496197d36c8761abb87e015e733162f7ca58",
+    "contentHash": "15d1e4af7e9ff78b37eaeda1ddf24b0640833a922ce87f989d6be2cc07a45417",
     "attentionHash": "46de2e143a4e8371eb7e2ad0ddcb5223175da0149b514fc5ab95ffde3456cc51"
   },
   "regionAffiliation": "Київська обл."
