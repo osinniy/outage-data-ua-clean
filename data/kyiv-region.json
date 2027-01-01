@@ -1,6 +1,6 @@
 {
   "regionId": "kyiv-region",
-  "lastUpdated": "2027-01-01T02:11:08.840Z",
+  "lastUpdated": "2027-01-01T02:16:11.531Z",
   "fact": {
     "data": {
       "1798754400": {
@@ -247,9 +247,9 @@
           "6": "no",
           "7": "no",
           "8": "no",
-          "9": "no",
-          "10": "no",
-          "11": "no",
+          "9": "yes",
+          "10": "yes",
+          "11": "second",
           "12": "yes",
           "13": "yes",
           "14": "yes",
@@ -273,32 +273,6 @@
           "6": "no",
           "7": "no",
           "8": "no",
-          "9": "yes",
-          "10": "yes",
-          "11": "second",
-          "12": "first",
-          "13": "yes",
-          "14": "yes",
-          "15": "second",
-          "16": "no",
-          "17": "no",
-          "18": "no",
-          "19": "no",
-          "20": "no",
-          "21": "no",
-          "22": "no",
-          "23": "yes",
-          "24": "yes"
-        },
-        "GPV6.2": {
-          "1": "first",
-          "2": "yes",
-          "3": "yes",
-          "4": "yes",
-          "5": "no",
-          "6": "no",
-          "7": "no",
-          "8": "no",
           "9": "no",
           "10": "no",
           "11": "no",
@@ -315,10 +289,36 @@
           "22": "first",
           "23": "yes",
           "24": "yes"
+        },
+        "GPV6.2": {
+          "1": "first",
+          "2": "yes",
+          "3": "yes",
+          "4": "yes",
+          "5": "first",
+          "6": "yes",
+          "7": "yes",
+          "8": "no",
+          "9": "no",
+          "10": "no",
+          "11": "no",
+          "12": "first",
+          "13": "yes",
+          "14": "yes",
+          "15": "second",
+          "16": "no",
+          "17": "no",
+          "18": "no",
+          "19": "no",
+          "20": "no",
+          "21": "no",
+          "22": "no",
+          "23": "yes",
+          "24": "yes"
         }
       }
     },
-    "update": "01.01.2027 04:11",
+    "update": "01.01.2027 04:16",
     "today": 1798754400
   },
   "preset": {
@@ -595,7 +595,7 @@
         "7": {}
       }
     },
-    "updateFact": "01.01.2027 04:11"
+    "updateFact": "01.01.2027 04:16"
   },
   "attention": {
     "text": "Плановий графік із резервного джерела."
@@ -605,15 +605,15 @@
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2027-01-01T02:11:08.840Z",
-    "attempt": 67447
+    "at": "2027-01-01T02:16:11.532Z",
+    "attempt": 67448
   },
   "meta": {
     "schemaVersion": "1.0.0",
     "fallback": true,
     "emergency": false,
     "bulletin": "unknown",
-    "contentHash": "55818173d2616d2b527657144e0681543afae933ca27eb82f4f4af3dd432588c",
+    "contentHash": "8bc4d6b296d0f5b46fb360d3c0332cc40c9e5155131ea6ece891d23f20ff761a",
     "attentionHash": "043baae661812f94ab7d982d25ca434faf83d33a663dd430fa9afbb42455f1ef"
   },
   "regionAffiliation": "Київська обл."
