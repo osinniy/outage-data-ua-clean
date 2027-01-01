@@ -1,6 +1,6 @@
 {
   "regionId": "kyiv-region",
-  "lastUpdated": "2027-01-01T13:41:17.127Z",
+  "lastUpdated": "2027-01-01T13:46:10.665Z",
   "fact": {
     "data": {
       "1798754400": {
@@ -318,7 +318,7 @@
         }
       }
     },
-    "update": "01.01.2027 15:41",
+    "update": "01.01.2027 15:46",
     "today": 1798754400
   },
   "preset": {
@@ -595,7 +595,7 @@
         "7": {}
       }
     },
-    "updateFact": "01.01.2027 15:41"
+    "updateFact": "01.01.2027 15:46"
   },
   "attention": {
     "text": "Плановий графік із резервного джерела."
@@ -605,15 +605,15 @@
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2027-01-01T13:41:17.127Z",
-    "attempt": 67585
+    "at": "2027-01-01T13:46:10.665Z",
+    "attempt": 67586
   },
   "meta": {
     "schemaVersion": "1.0.0",
     "fallback": true,
     "emergency": false,
     "bulletin": "unknown",
-    "contentHash": "e26786afb7754355318f83155349e55a1d64cd5652e228a977b316e7cb30d1d3",
+    "contentHash": "67d20249325fd6566d126737074075f4803fdd19e7d0c73be87498ca8cf9a08c",
     "attentionHash": "043baae661812f94ab7d982d25ca434faf83d33a663dd430fa9afbb42455f1ef"
   },
   "regionAffiliation": "Київська обл."
