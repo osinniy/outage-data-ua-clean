@@ -1,6 +1,6 @@
 {
   "regionId": "dnipro",
-  "lastUpdated": "2027-01-01T05:16:06.905Z",
+  "lastUpdated": "2027-01-01T05:21:11.728Z",
   "fact": {
     "data": {
       "1798754400": {
@@ -474,7 +474,7 @@
         }
       }
     },
-    "update": "01.01.2027 07:16",
+    "update": "01.01.2027 07:21",
     "today": 1798754400
   },
   "preset": {
@@ -1003,7 +1003,7 @@
         "7": {}
       }
     },
-    "updateFact": "01.01.2027 07:16"
+    "updateFact": "01.01.2027 07:21"
   },
   "attention": {
     "text": "Плановий графік із резервного джерела."
@@ -1013,15 +1013,15 @@
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2027-01-01T05:16:06.905Z",
-    "attempt": 67485
+    "at": "2027-01-01T05:21:11.729Z",
+    "attempt": 67486
   },
   "meta": {
     "schemaVersion": "1.0.0",
     "fallback": true,
     "emergency": false,
     "bulletin": "unknown",
-    "contentHash": "ad72f04cab1ff14482978ed38c0c6819ae2255ca5ba558b97a0e13124cd94086",
+    "contentHash": "9eaa6ce3ea3fcdc654e65dd82209023de02e2fffcb1d3bfff1c8d9934c2818f5",
     "attentionHash": "043baae661812f94ab7d982d25ca434faf83d33a663dd430fa9afbb42455f1ef"
   },
   "regionAffiliation": "Дніпро та обл."
