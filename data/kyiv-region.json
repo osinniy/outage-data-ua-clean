@@ -1,6 +1,6 @@
 {
   "regionId": "kyiv-region",
-  "lastUpdated": "2027-01-01T16:16:13.293Z",
+  "lastUpdated": "2027-01-01T16:21:09.018Z",
   "fact": {
     "data": {
       "1798754400": {
@@ -27,8 +27,8 @@
           "20": "no",
           "21": "no",
           "22": "no",
-          "23": "no",
-          "24": "no"
+          "23": "first",
+          "24": "yes"
         },
         "GPV1.2": {
           "1": "no",
@@ -105,7 +105,7 @@
           "20": "no",
           "21": "no",
           "22": "no",
-          "23": "yes",
+          "23": "first",
           "24": "yes"
         },
         "GPV3.1": {
@@ -130,7 +130,7 @@
           "19": "yes",
           "20": "yes",
           "21": "yes",
-          "22": "second",
+          "22": "yes",
           "23": "no",
           "24": "no"
         },
@@ -156,7 +156,7 @@
           "19": "yes",
           "20": "yes",
           "21": "yes",
-          "22": "second",
+          "22": "yes",
           "23": "no",
           "24": "no"
         },
@@ -284,9 +284,9 @@
           "17": "no",
           "18": "no",
           "19": "no",
-          "20": "no",
-          "21": "no",
-          "22": "first",
+          "20": "yes",
+          "21": "yes",
+          "22": "yes",
           "23": "yes",
           "24": "yes"
         },
@@ -312,13 +312,13 @@
           "19": "no",
           "20": "no",
           "21": "no",
-          "22": "no",
+          "22": "first",
           "23": "yes",
           "24": "yes"
         }
       }
     },
-    "update": "01.01.2027 18:16",
+    "update": "01.01.2027 18:21",
     "today": 1798754400
   },
   "preset": {
@@ -595,7 +595,7 @@
         "7": {}
       }
     },
-    "updateFact": "01.01.2027 18:16"
+    "updateFact": "01.01.2027 18:21"
   },
   "attention": {
     "text": "Плановий графік із резервного джерела."
@@ -605,15 +605,15 @@
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2027-01-01T16:16:13.293Z",
-    "attempt": 67616
+    "at": "2027-01-01T16:21:09.019Z",
+    "attempt": 67617
   },
   "meta": {
     "schemaVersion": "1.0.0",
     "fallback": true,
     "emergency": false,
     "bulletin": "unknown",
-    "contentHash": "3a64f112c8d5fa327b83e93cf51eb160f16b8db25ede4849c3a251eb7b6c939c",
+    "contentHash": "36f5ef8b469675a057fa881027d5a9e06b06abae6d11ae34a51aca7488d10bc9",
     "attentionHash": "043baae661812f94ab7d982d25ca434faf83d33a663dd430fa9afbb42455f1ef"
   },
   "regionAffiliation": "Київська обл."
