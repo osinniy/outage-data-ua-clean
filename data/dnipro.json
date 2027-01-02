@@ -1,6 +1,6 @@
 {
   "regionId": "dnipro",
-  "lastUpdated": "2027-01-02T11:06:09.984Z",
+  "lastUpdated": "2027-01-02T11:11:05.312Z",
   "fact": {
     "data": {
       "1798840800": {
@@ -474,7 +474,7 @@
         }
       }
     },
-    "update": "02.01.2027 13:06",
+    "update": "02.01.2027 13:11",
     "today": 1798840800
   },
   "preset": {
@@ -1003,7 +1003,7 @@
         "7": {}
       }
     },
-    "updateFact": "02.01.2027 13:06"
+    "updateFact": "02.01.2027 13:11"
   },
   "attention": {
     "text": "Статус екстрених відключень суперечливий. Графік може не діяти."
@@ -1013,15 +1013,15 @@
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2027-01-02T11:06:09.984Z",
-    "attempt": 67843
+    "at": "2027-01-02T11:11:05.312Z",
+    "attempt": 67844
   },
   "meta": {
     "schemaVersion": "1.0.0",
     "fallback": true,
     "emergency": null,
     "bulletin": "unknown",
-    "contentHash": "73c6d0084f34d200df1ce20067570d24744c1f6287dd4b77e52494da8d71c3dc",
+    "contentHash": "b8e05affa656313aee6b11ece1c8159858cb596ab01ff1d4558de132a555c133",
     "attentionHash": "02a453fb49c07f19eca95f0346776ac6ab61b6b1e9a8068c00dbf2cbc10911bf"
   },
   "regionAffiliation": "Дніпро та обл."

@@ -1,6 +1,6 @@
 {
   "regionId": "kyiv-region",
-  "lastUpdated": "2027-01-02T11:06:10.708Z",
+  "lastUpdated": "2027-01-02T11:11:05.869Z",
   "fact": {
     "data": {
       "1798840800": {
@@ -318,7 +318,7 @@
         }
       }
     },
-    "update": "02.01.2027 13:06",
+    "update": "02.01.2027 13:11",
     "today": 1798840800
   },
   "preset": {
@@ -595,26 +595,26 @@
         "7": {}
       }
     },
-    "updateFact": "02.01.2027 13:06"
+    "updateFact": "02.01.2027 13:11"
   },
   "attention": {
-    "text": "Плановий графік із резервного джерела."
+    "text": "Екстрені відключення. Плановий графік не діє."
   },
   "lastUpdateStatus": {
     "status": "parsed",
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2027-01-02T11:06:10.708Z",
-    "attempt": 67842
+    "at": "2027-01-02T11:11:05.870Z",
+    "attempt": 67843
   },
   "meta": {
     "schemaVersion": "1.0.0",
     "fallback": true,
-    "emergency": false,
-    "bulletin": "unknown",
-    "contentHash": "5762bf3910d1a6f72fbf0561fec3e790795c759fe5509fd7926e08aa7379c8cf",
-    "attentionHash": "043baae661812f94ab7d982d25ca434faf83d33a663dd430fa9afbb42455f1ef"
+    "emergency": true,
+    "bulletin": "active",
+    "contentHash": "7bcbdf5c98a381170f1df99f3c36dfab70f988058856e0996e3f6b4eb52c9712",
+    "attentionHash": "125899a4ec3dd01f45cde653636cc173066c1c474a1fe91a821c0953a2a82c4d"
   },
   "regionAffiliation": "Київська обл."
 }
