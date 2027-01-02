@@ -1,6 +1,6 @@
 {
   "regionId": "dnipro",
-  "lastUpdated": "2027-01-02T16:21:07.780Z",
+  "lastUpdated": "2027-01-02T16:26:05.709Z",
   "fact": {
     "data": {
       "1798840800": {
@@ -474,7 +474,7 @@
         }
       }
     },
-    "update": "02.01.2027 18:21",
+    "update": "02.01.2027 18:26",
     "today": 1798840800
   },
   "preset": {
@@ -1003,26 +1003,26 @@
         "7": {}
       }
     },
-    "updateFact": "02.01.2027 18:21"
+    "updateFact": "02.01.2027 18:26"
   },
   "attention": {
-    "text": "Статус екстрених відключень суперечливий. Графік може не діяти."
+    "text": "Плановий графік із резервного джерела."
   },
   "lastUpdateStatus": {
     "status": "parsed",
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2027-01-02T16:21:07.781Z",
-    "attempt": 67906
+    "at": "2027-01-02T16:26:05.710Z",
+    "attempt": 67907
   },
   "meta": {
     "schemaVersion": "1.0.0",
     "fallback": true,
-    "emergency": null,
+    "emergency": false,
     "bulletin": "unknown",
-    "contentHash": "544a734926bed12a31f01436a287710b1d0b5673ab4d23b838e38eabec55ef3c",
-    "attentionHash": "02a453fb49c07f19eca95f0346776ac6ab61b6b1e9a8068c00dbf2cbc10911bf"
+    "contentHash": "241ebd154e72772e3b2b4134338a8739b585eb8dcbe41ae570742de627677290",
+    "attentionHash": "043baae661812f94ab7d982d25ca434faf83d33a663dd430fa9afbb42455f1ef"
   },
   "regionAffiliation": "Дніпро та обл."
 }
