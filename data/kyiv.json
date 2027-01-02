@@ -1,6 +1,6 @@
 {
   "regionId": "kyiv",
-  "lastUpdated": "2027-01-02T16:56:07.715Z",
+  "lastUpdated": "2027-01-02T17:01:30.082Z",
   "fact": {
     "data": {
       "1798840800": {
@@ -1566,7 +1566,7 @@
         }
       }
     },
-    "update": "02.01.2027 18:56",
+    "update": "02.01.2027 19:01",
     "today": 1798840800
   },
   "preset": {
@@ -2437,7 +2437,7 @@
         "7": {}
       }
     },
-    "updateFact": "02.01.2027 18:56"
+    "updateFact": "02.01.2027 19:01"
   },
   "attention": {
     "text": "Екстрені відключення. Плановий графік не діє."
@@ -2447,15 +2447,15 @@
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2027-01-02T16:56:07.716Z",
-    "attempt": 67913
+    "at": "2027-01-02T17:01:30.083Z",
+    "attempt": 67914
   },
   "meta": {
     "schemaVersion": "1.0.0",
     "fallback": true,
     "emergency": true,
     "bulletin": "active",
-    "contentHash": "efd7f72ebebb76291694497314c748b13b6510bb4812197f3efcb9158e03b9f5",
+    "contentHash": "eae26adb4d233b3a548dfbfe662edb53477d8cb97d6001513497025100f5088a",
     "attentionHash": "125899a4ec3dd01f45cde653636cc173066c1c474a1fe91a821c0953a2a82c4d"
   },
   "regionAffiliation": "м. Київ"
