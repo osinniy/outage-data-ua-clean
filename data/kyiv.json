@@ -1,6 +1,6 @@
 {
   "regionId": "kyiv",
-  "lastUpdated": "2027-01-02T17:16:19.979Z",
+  "lastUpdated": "2027-01-02T17:31:28.622Z",
   "fact": {
     "data": {
       "1798840800": {
@@ -1566,7 +1566,7 @@
         }
       }
     },
-    "update": "02.01.2027 19:16",
+    "update": "02.01.2027 19:31",
     "today": 1798840800
   },
   "preset": {
@@ -2437,25 +2437,25 @@
         "7": {}
       }
     },
-    "updateFact": "02.01.2027 19:16"
+    "updateFact": "02.01.2027 19:31"
   },
   "attention": {
     "text": "Екстрені відключення. Плановий графік не діє."
   },
   "lastUpdateStatus": {
-    "status": "error",
-    "ok": false,
-    "code": 422,
-    "message": "Marker `DisconSchedule.fact =` not found in /home/runner/work/outage-data-ua-clean/outage-data-ua-clean/outputs/kyiv.html",
-    "at": "2027-01-02T17:26:10.297Z",
-    "attempt": 67919
+    "status": "parsed",
+    "ok": true,
+    "code": 200,
+    "message": null,
+    "at": "2027-01-02T17:31:28.623Z",
+    "attempt": 67920
   },
   "meta": {
     "schemaVersion": "1.0.0",
     "fallback": true,
     "emergency": true,
     "bulletin": "active",
-    "contentHash": "8d03dd8b95d1fa0eb91b93381a4f0a3eae951699971037ee045af6e8a1eefc35",
+    "contentHash": "bc9433fc0c7410e73315619e4222423f2608bb087f6289779abd7b3402882934",
     "attentionHash": "125899a4ec3dd01f45cde653636cc173066c1c474a1fe91a821c0953a2a82c4d"
   },
   "regionAffiliation": "м. Київ"
