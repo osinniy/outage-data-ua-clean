@@ -1009,12 +1009,12 @@
     "text": "Плановий графік із резервного джерела."
   },
   "lastUpdateStatus": {
-    "status": "parsed",
-    "ok": true,
-    "code": 200,
-    "message": null,
-    "at": "2027-01-02T10:16:12.083Z",
-    "attempt": 67833
+    "status": "error",
+    "ok": false,
+    "code": 422,
+    "message": "Marker `DisconSchedule.fact =` not found in /home/runner/work/outage-data-ua-clean/outage-data-ua-clean/outputs/dnipro.html",
+    "at": "2027-01-02T10:21:06.596Z",
+    "attempt": 67834
   },
   "meta": {
     "schemaVersion": "1.0.0",
