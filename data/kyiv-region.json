@@ -1,6 +1,6 @@
 {
   "regionId": "kyiv-region",
-  "lastUpdated": "2027-01-02T00:51:07.517Z",
+  "lastUpdated": "2027-01-02T04:51:07.112Z",
   "fact": {
     "data": {
       "1798840800": {
@@ -9,11 +9,11 @@
           "2": "yes",
           "3": "yes",
           "4": "yes",
-          "5": "second",
-          "6": "no",
-          "7": "no",
-          "8": "no",
-          "9": "first",
+          "5": "yes",
+          "6": "yes",
+          "7": "yes",
+          "8": "yes",
+          "9": "yes",
           "10": "yes",
           "11": "yes",
           "12": "yes",
@@ -35,11 +35,11 @@
           "2": "yes",
           "3": "yes",
           "4": "yes",
-          "5": "second",
-          "6": "no",
-          "7": "no",
-          "8": "no",
-          "9": "first",
+          "5": "yes",
+          "6": "yes",
+          "7": "yes",
+          "8": "yes",
+          "9": "yes",
           "10": "yes",
           "11": "yes",
           "12": "yes",
@@ -65,7 +65,7 @@
           "6": "yes",
           "7": "yes",
           "8": "yes",
-          "9": "no",
+          "9": "yes",
           "10": "no",
           "11": "no",
           "12": "first",
@@ -87,11 +87,11 @@
           "2": "yes",
           "3": "yes",
           "4": "yes",
-          "5": "second",
-          "6": "no",
-          "7": "no",
-          "8": "no",
-          "9": "first",
+          "5": "yes",
+          "6": "yes",
+          "7": "yes",
+          "8": "yes",
+          "9": "yes",
           "10": "yes",
           "11": "yes",
           "12": "yes",
@@ -112,7 +112,7 @@
           "1": "no",
           "2": "no",
           "3": "no",
-          "4": "first",
+          "4": "yes",
           "5": "yes",
           "6": "yes",
           "7": "yes",
@@ -132,12 +132,12 @@
           "21": "no",
           "22": "no",
           "23": "no",
-          "24": "no"
+          "24": "yes"
         },
         "GPV3.2": {
           "1": "no",
           "2": "no",
-          "3": "no",
+          "3": "first",
           "4": "yes",
           "5": "yes",
           "6": "yes",
@@ -147,9 +147,9 @@
           "10": "no",
           "11": "no",
           "12": "no",
-          "13": "first",
-          "14": "yes",
-          "15": "yes",
+          "13": "no",
+          "14": "no",
+          "15": "first",
           "16": "yes",
           "17": "yes",
           "18": "yes",
@@ -173,9 +173,9 @@
           "10": "no",
           "11": "no",
           "12": "no",
-          "13": "no",
-          "14": "no",
-          "15": "first",
+          "13": "first",
+          "14": "yes",
+          "15": "yes",
           "16": "yes",
           "17": "yes",
           "18": "yes",
@@ -183,8 +183,8 @@
           "20": "no",
           "21": "no",
           "22": "no",
-          "23": "yes",
-          "24": "yes"
+          "23": "no",
+          "24": "no"
         },
         "GPV4.2": {
           "1": "no",
@@ -194,7 +194,7 @@
           "5": "yes",
           "6": "yes",
           "7": "yes",
-          "8": "yes",
+          "8": "no",
           "9": "no",
           "10": "no",
           "11": "no",
@@ -209,14 +209,14 @@
           "20": "no",
           "21": "no",
           "22": "no",
-          "23": "no",
+          "23": "yes",
           "24": "yes"
         },
         "GPV5.1": {
           "1": "second",
           "2": "no",
           "3": "no",
-          "4": "no",
+          "4": "first",
           "5": "yes",
           "6": "yes",
           "7": "yes",
@@ -242,8 +242,8 @@
           "1": "second",
           "2": "no",
           "3": "no",
-          "4": "no",
-          "5": "no",
+          "4": "first",
+          "5": "yes",
           "6": "yes",
           "7": "yes",
           "8": "yes",
@@ -269,8 +269,8 @@
           "2": "no",
           "3": "no",
           "4": "no",
-          "5": "no",
-          "6": "first",
+          "5": "yes",
+          "6": "yes",
           "7": "yes",
           "8": "yes",
           "9": "yes",
@@ -295,7 +295,7 @@
           "2": "no",
           "3": "no",
           "4": "no",
-          "5": "no",
+          "5": "yes",
           "6": "yes",
           "7": "yes",
           "8": "yes",
@@ -318,7 +318,7 @@
         }
       }
     },
-    "update": "02.01.2027 02:51",
+    "update": "02.01.2027 06:51",
     "today": 1798840800
   },
   "preset": {
@@ -595,25 +595,25 @@
         "7": {}
       }
     },
-    "updateFact": "02.01.2027 02:51"
+    "updateFact": "02.01.2027 06:51"
   },
   "attention": {
     "text": "Плановий графік із резервного джерела."
   },
   "lastUpdateStatus": {
-    "status": "error",
-    "ok": false,
-    "code": 422,
-    "message": "Marker `DisconSchedule.fact =` not found in /home/runner/work/outage-data-ua-clean/outage-data-ua-clean/outputs/kyiv-region.html",
-    "at": "2027-01-02T04:46:05.956Z",
-    "attempt": 67766
+    "status": "parsed",
+    "ok": true,
+    "code": 200,
+    "message": null,
+    "at": "2027-01-02T04:51:07.112Z",
+    "attempt": 67767
   },
   "meta": {
     "schemaVersion": "1.0.0",
     "fallback": true,
     "emergency": false,
     "bulletin": "unknown",
-    "contentHash": "e90632ff5519b9c676b931db759d2a448460b0160e019b27457755b8a3a8cc1a",
+    "contentHash": "fa27bcb0ec2471a77f132bc3f39691a9ca4c8c0ad5172509028a4b742f435b93",
     "attentionHash": "043baae661812f94ab7d982d25ca434faf83d33a663dd430fa9afbb42455f1ef"
   },
   "regionAffiliation": "Київська обл."

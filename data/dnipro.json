@@ -1,6 +1,6 @@
 {
   "regionId": "dnipro",
-  "lastUpdated": "2027-01-02T00:51:06.961Z",
+  "lastUpdated": "2027-01-02T04:51:06.473Z",
   "fact": {
     "data": {
       "1798840800": {
@@ -474,7 +474,7 @@
         }
       }
     },
-    "update": "02.01.2027 02:51",
+    "update": "02.01.2027 06:51",
     "today": 1798840800
   },
   "preset": {
@@ -1003,25 +1003,25 @@
         "7": {}
       }
     },
-    "updateFact": "02.01.2027 02:51"
+    "updateFact": "02.01.2027 06:51"
   },
   "attention": {
     "text": "Плановий графік із резервного джерела."
   },
   "lastUpdateStatus": {
-    "status": "error",
-    "ok": false,
-    "code": 422,
-    "message": "Marker `DisconSchedule.fact =` not found in /home/runner/work/outage-data-ua-clean/outage-data-ua-clean/outputs/dnipro.html",
-    "at": "2027-01-02T04:46:05.335Z",
-    "attempt": 67767
+    "status": "parsed",
+    "ok": true,
+    "code": 200,
+    "message": null,
+    "at": "2027-01-02T04:51:06.474Z",
+    "attempt": 67768
   },
   "meta": {
     "schemaVersion": "1.0.0",
     "fallback": true,
     "emergency": false,
     "bulletin": "unknown",
-    "contentHash": "842ff1e2a71dc689ddf35b74e6044e1e9f59e95c3e8e85e687b85c86e7c1014b",
+    "contentHash": "4c4070322283726cee3dd44e853a7012563371616af1228ff46642af82e24be9",
     "attentionHash": "043baae661812f94ab7d982d25ca434faf83d33a663dd430fa9afbb42455f1ef"
   },
   "regionAffiliation": "Дніпро та обл."
